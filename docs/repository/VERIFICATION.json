@@ -3,11 +3,65 @@
   "candidateBytes": 1209748,
   "findings": [],
   "scope": "Pattern and file-type review; not proof of copyright clearance or absence of all possible secrets",
-  "tests": "156 automated tests passed",
+  "tests": "158 automated tests passed",
   "typecheck": "passed",
   "productionBuild": "passed; existing chunk-size warning",
-  "runtimeChanges": "none",
+  "runtimeChanges": "Bone-texture upload deduplication and spatial settled-remains batching; native models/materials/pose refresh and gameplay preserved",
   "assetPolicy": "611 runtime binaries kept locally; not staged because rights remain unresolved",
   "github": "No authenticated GitHub CLI/API credential was found; no remote created or pushed",
-  "license": "No open-source license selected"
+  "license": "No open-source license selected",
+  "performancePass": {
+    "status": "Partial performance improvement; not stutter-free",
+    "settings": "HIGH,1280x720,DPR1,real Chromium Metal,120s Wave70 prepared accumulated battlefield; native AI/physics/animation active; profiler sampling enabled",
+    "before": {
+      "meanFPS": 53.109368758404074,
+      "P95ms": 33.30000000000291,
+      "P99ms": 50,
+      "worstMs": 183.29999999999927,
+      "over100ms": 7,
+      "meanGPUms": 16.839982670890105,
+      "meanCPUms": 13.60947615341622,
+      "renderCallsAtEnd": 336,
+      "floatTextureUploads": 202651,
+      "corpses": 10,
+      "persistentFragments": 432,
+      "remainsBatches": 140
+    },
+    "after": {
+      "meanFPS": 56.40339816759587,
+      "P95ms": 16.800000000017462,
+      "P99ms": 33.40000000000873,
+      "worstMs": 333.3000000000029,
+      "over100ms": 2,
+      "meanGPUms": 11.814842746057499,
+      "meanCPUms": 12.298614796023786,
+      "renderCallsAtEnd": 269,
+      "floatTextureUploads": 144737,
+      "corpses": 16,
+      "persistentFragments": 339,
+      "remainsBatches": 41
+    },
+    "comparisonLimit": "Same scripted workload/settings/duration, not identical trajectories/deaths; nondeterministic AI and system load differ. Original45s repeat reached59.7FPS, so no blanket FPS recovery claim. Not a matched comparison to older8\u201312FPS results.",
+    "browserChecksPassed": 27,
+    "assetChanges": [],
+    "inputSmoke": {
+      "preset": "MEDIUM",
+      "meanFPS": 59.60476838147049,
+      "metrics": {
+        "events": 61,
+        "eventQueueMaxMs": 20.199999928474426,
+        "aimMaxMs": 1.8000000715255737,
+        "reticleSubmitMaxMs": 8.899999976158142,
+        "fireSampleAgeMs": 16.09999990463257,
+        "sequence": 61,
+        "aimSequence": 61,
+        "renderSequence": 61,
+        "fireSequence": 61,
+        "x": 625.1654663085938,
+        "y": 342.0432434082031
+      },
+      "errors": [],
+      "caveat": "61 real browser pointer events and firing in a short warm encounter; not physical input-to-photon or long-session guarantee"
+    }
+  }
 }

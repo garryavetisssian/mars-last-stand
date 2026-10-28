@@ -111,3 +111,7 @@ Tests, type checking and production build are useful gates, not evidence that ev
 No open-source license has been authorized. Supplied GLBs, concept art, music, generated audio and derivative media have unresolved redistribution/commercial-use questions. The documented ElevenLabs Free-tier source is not established as commercially cleared. These files are excluded even from a prospective private remote.
 
 See [publication checklist](docs/repository/PUBLICATION.md). Private repository access would be limited to invited users; ordinary portfolio visitors could not browse it. Public visibility requires explicit owner approval after rights, privacy and binary-size review.
+
+### Performance pass — 2026-10-28
+
+An isolated120-second HIGH720pDPR1 prepared Wave70 workload measured53.1FPS before and56.4FPS after unchanged-pose bone-upload deduplication and spatial remains batching. P95 frame time33.3→16.8ms; mean GPU time16.8→11.8ms. This is partial progress: random encounters differ, a repeat of the original short test also approached60FPS, and the final worst frame remained333.3ms. No stutter-free or sustained60FPS claim. Models, textures, native animation synchronization and physics are preserved.158automated tests/type/build and27focused browser checks pass.

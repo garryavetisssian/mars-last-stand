@@ -1,3 +1,4 @@
+import {installSkeletonUploads} from './skeletonUploads.ts';
 import {blackoutMaterial} from './blackout.ts';
 import {frameProfile} from './frameProfile.ts';
 import {directionalLocomotion,locomotionCycleRate} from './locomotion.ts';
@@ -22,7 +23,7 @@ export function installSkeletal(root:T.Group,template:T.Group,height:number,type
  // its frame counter. A shadow pass updates that cache at the new counter; skipping
  // the next shadow pass can therefore reuse last frame's pose. Refresh after world
  // matrices are final and immediately before uploading the skin for the main draw.
- if(o instanceof T.SkinnedMesh){const skin=o,before=skin.onBeforeRender;skin.onBeforeRender=function(...args){before.apply(this,args);skin.skeleton.update();};}
+ if(o instanceof T.SkinnedMesh){const skin=o,before=skin.onBeforeRender;installSkeletonUploads(skin.skeleton);skin.onBeforeRender=function(...args){before.apply(this,args);skin.skeleton.update();};}
  // The player must always render. Enemies outside the camera can be culled using
  // a generous fixed envelope, rather than recomputing every skinned vertex.
  if(type>=0&&o instanceof T.SkinnedMesh){o.geometry.computeBoundingSphere();o.boundingSphere=o.geometry.boundingSphere!.clone();o.boundingSphere.radius*=4;o.frustumCulled=true;}else o.frustumCulled=false;}});root.add(model);root.updateMatrixWorld(true);
