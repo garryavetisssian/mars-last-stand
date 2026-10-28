@@ -1,0 +1,12 @@
+import * as T from 'three';
+export const phantomBalance={speed:1.85,duration:2,cooldown:6,enter:.45,exit:.55,maxExtension:1.5};
+const shell=new T.IcosahedronGeometry(.61,2),ring=new T.TorusGeometry(.65,.016,4,32);
+const vertex=`varying vec3 p;uniform float clock;void main(){p=position;float n=sin(position.x*17.+clock*9.)*sin(position.y*13.-clock*7.);vec3 q=position+normal*n*.065;gl_Position=projectionMatrix*modelViewMatrix*vec4(q,1.);}`;
+const fragment=`varying vec3 p;uniform float clock;uniform float alpha;void main(){float n=sin(p.x*24.+p.y*19.+clock*12.)*sin(p.z*21.-clock*8.);float f=pow(abs(n),8.);gl_FragColor=vec4(mix(vec3(.19,.025,.48),vec3(.72,.45,1.),f),alpha*(.2+f*.7));}`;
+/** Attached only to Phantoms; shared geometry, one small shader material per active actor. */
+export class PhantomOrb{
+ root=new T.Group();private organic:T.Object3D[];private scales:T.Vector3[];private material:T.ShaderMaterial;private wisps:T.Mesh[]=[];
+ constructor(actor:T.Group){this.organic=[...actor.children];this.scales=this.organic.map(o=>o.scale.clone());this.material=new T.ShaderMaterial({vertexShader:vertex,fragmentShader:fragment,uniforms:{clock:{value:0},alpha:{value:0}},transparent:true,depthWrite:false,blending:T.AdditiveBlending});const core=new T.Mesh(shell,this.material);this.root.add(core);const inner=new T.Mesh(shell,this.material);inner.scale.setScalar(.65);this.root.add(inner);for(let i=0;i<3;i++){const w=new T.Mesh(ring,new T.MeshBasicMaterial({color:i===0?0xcba2ff:0x8747ff,transparent:true,opacity:.65,depthWrite:false,blending:T.AdditiveBlending}));w.rotation.set(i*.9,i*1.3,.5);this.wisps.push(w);this.root.add(w);}this.root.name='PHANTOM_SPECTRAL_ORB';this.root.position.y=1;this.root.visible=false;actor.add(this.root);}
+ update(phase:string,remaining:number,time:number){const amount=phase==='phased'?1:phase==='entering'?1-Math.max(0,remaining)/phantomBalance.enter:phase==='exiting'?Math.max(0,remaining)/phantomBalance.exit:0;this.root.visible=amount>.01;this.root.scale.setScalar(.6+amount*.5+Math.sin(time*17)*.04);this.material.uniforms.clock.value=time;this.material.uniforms.alpha.value=amount;this.organic.forEach((o,i)=>{o.visible=amount<.97;o.scale.copy(this.scales[i]).multiplyScalar(Math.max(.04,1-amount*.86));});this.wisps.forEach((w,i)=>{w.rotation.x=time*(1.8+i);w.rotation.z=-time*(2+i);w.scale.setScalar(1+Math.sin(time*9+i)*.12);});}
+ dispose(){this.update('materialized',0,0);this.material.dispose();for(const w of this.wisps)(w.material as T.Material).dispose();this.root.removeFromParent();}
+}

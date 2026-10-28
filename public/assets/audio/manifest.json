@@ -1,0 +1,1818 @@
+{
+  "version": 7,
+  "events": {
+    "weapon.SP18.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.SP18.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.SP18.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.AR01.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.AR01.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.AR01.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.VPR7.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.VPR7.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.VPR7.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.BRK12.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.BRK12.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.PX9.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.PX9.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.HX40.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.HX40.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.GL6.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_03.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.GL6.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.OMEGA6.fire": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_02.wav"
+      ],
+      "category": "fire",
+      "priority": 100,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 1,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "weapon.OMEGA6.reload": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_reload_01.wav"
+      ],
+      "category": "reload",
+      "priority": 80,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.OMEGA6.charge": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_charge_01.wav"
+      ],
+      "category": "charge",
+      "priority": 92,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.BRK12.pump": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_pump_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.SP18.finish": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_finish_01.wav"
+      ],
+      "category": "handling",
+      "priority": 80,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.switch": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_switch_01.wav"
+      ],
+      "category": "handling",
+      "priority": 70,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.HX40.impact": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_impact_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 90,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.GL6.impact": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_impact_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 90,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.OMEGA6.impact": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_impact_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 90,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "player.step": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_02.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_03.wav"
+      ],
+      "category": "step",
+      "priority": 35,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.step.metal": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_metal_01.wav"
+      ],
+      "category": "step",
+      "priority": 35,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.step.rock": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_rock_01.wav"
+      ],
+      "category": "step",
+      "priority": 35,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.step.concrete": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_concrete_01.wav"
+      ],
+      "category": "step",
+      "priority": 35,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.sprint": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_sprint_01.wav"
+      ],
+      "category": "step",
+      "priority": 35,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.jump": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_jump_01.wav"
+      ],
+      "category": "movement",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.land": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_01.wav"
+      ],
+      "category": "movement",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.land.heavy": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_heavy_01.wav"
+      ],
+      "category": "movement",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_02.wav"
+      ],
+      "category": "reaction",
+      "priority": 90,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.armor": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_armor_01.wav"
+      ],
+      "category": "reaction",
+      "priority": 90,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.shieldBreak": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_shieldBreak_01.wav"
+      ],
+      "category": "reaction",
+      "priority": 105,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.lowHealth": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_lowHealth_01.wav"
+      ],
+      "category": "reaction",
+      "priority": 110,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_death_01.wav"
+      ],
+      "category": "reaction",
+      "priority": 100,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.grenade": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_grenade_01.wav"
+      ],
+      "category": "handling",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "cover.hit": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_hit_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "cover.rock": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_rock_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "cover.destroy": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_destroy_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.hit": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_hit_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "explosion.grenade": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_grenade_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 85,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "explosion.environment": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_environment_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 85,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "explosion.bombardier": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_bombardier_01.wav"
+      ],
+      "category": "explosion",
+      "priority": 85,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.9,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.select": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_select_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.confirm": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_confirm_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.pause": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_pause_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.unlock": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_unlock_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.waveStart": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveStart_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ui.waveComplete": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveComplete_01.wav"
+      ],
+      "category": "ui",
+      "priority": 99,
+      "max": 2,
+      "pitch": 0,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "pickup.ammo": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_ammo_01.wav"
+      ],
+      "category": "ui",
+      "priority": 70,
+      "max": 2,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "pickup.armor": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_armor_01.wav"
+      ],
+      "category": "ui",
+      "priority": 70,
+      "max": 2,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "pickup.grenade": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_grenade_01.wav"
+      ],
+      "category": "ui",
+      "priority": 70,
+      "max": 2,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "pickup.health": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_health_01.wav"
+      ],
+      "category": "ui",
+      "priority": 70,
+      "max": 2,
+      "channel": "ui",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.attack": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_02.wav"
+      ],
+      "category": "enemy",
+      "priority": 65,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.RAVAGER.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_death_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.PHANTOM.attack": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_02.wav"
+      ],
+      "category": "enemy",
+      "priority": 65,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.PHANTOM.vocal": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_vocal_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.SPITTER.attack": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_02.wav"
+      ],
+      "category": "enemy",
+      "priority": 65,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.SPITTER.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_death_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.attack": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_02.wav"
+      ],
+      "category": "enemy",
+      "priority": 65,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.REAPER.attack": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_02.wav"
+      ],
+      "category": "fire",
+      "priority": 80,
+      "max": 3,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "enemy.REAPER.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_death_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "ambience.mars": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_mars_01.wav"
+      ],
+      "category": "ambience",
+      "priority": 0,
+      "max": 3,
+      "channel": "ambience",
+      "gain": 0.24,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "ambience.machinery": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_machinery_01.wav"
+      ],
+      "category": "ambience",
+      "priority": 0,
+      "max": 3,
+      "channel": "ambience",
+      "gain": 0.24,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "cover.break.metal": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_metal_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "cover.break.concrete": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_concrete_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "player.dodge": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/player_dodge_01.wav"
+      ],
+      "category": "movement",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.PHANTOM.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_death_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_death_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "weapon.BRK12.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.PX9.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.HX40.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.GL6.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "weapon.OMEGA6.empty": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_empty_01.wav"
+      ],
+      "category": "handling",
+      "priority": 75,
+      "max": 2,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "grenade.bounce": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/grenade_bounce_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "cover.concrete": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_concrete_01.wav"
+      ],
+      "category": "impact",
+      "priority": 55,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.PHANTOM.reform": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_reform_01.wav"
+      ],
+      "category": "enemy",
+      "priority": 50,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.65,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.roar": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_roar_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.step": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_step_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.charge": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_charge_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.launch": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_launch_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.cannon": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_02.wav"
+      ],
+      "category": "fire",
+      "priority": 85,
+      "max": 4,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.025,
+      "rate": 1
+    },
+    "enemy.HIVE.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_spawn_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.melee": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_melee_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.HIVE.death": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_death_01.wav"
+      ],
+      "category": "boss",
+      "priority": 88,
+      "max": 2,
+      "pitch": 0,
+      "channel": "sfx",
+      "gain": 0.8,
+      "cooldown": 0.1,
+      "rate": 1
+    },
+    "enemy.RAVAGER.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.move": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.prepare": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_prepare_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_spawn_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.move": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.prepare": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_prepare_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_spawn_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.SPITTER.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.SPITTER.move": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.SPITTER.prepare": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_prepare_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.SPITTER.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.SPITTER.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_spawn_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.move": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.prepare": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_prepare_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.BOMBARDIER.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_spawn_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.REAPER.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.REAPER.move": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.REAPER.prepare": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_prepare_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.REAPER.hurt": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.REAPER.spawn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_spawn_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.RAVAGER.leap": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_leap_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.PHANTOM.phaseMove": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_phaseMove_01.wav"
+      ],
+      "category": "ambience",
+      "channel": "ambience",
+      "gain": 0.18,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.emerge": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_emerge_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.breath": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_breath_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.chitin": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_chitin_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.pain": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_01.wav",
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_02.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.stomp": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_stomp_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "enemy.HIVE.rupture": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_rupture_01.wav"
+      ],
+      "category": "enemy",
+      "channel": "sfx",
+      "gain": 0.8,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "acid.impact": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/acid_impact_01.wav"
+      ],
+      "category": "impact",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "acid.puddle": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/acid_puddle_01.wav"
+      ],
+      "category": "ambience",
+      "channel": "ambience",
+      "gain": 0.24,
+      "max": 3,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "fire.ignite": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/fire_ignite_01.wav"
+      ],
+      "category": "impact",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "fire.burn": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/fire_burn_01.wav"
+      ],
+      "category": "ambience",
+      "channel": "ambience",
+      "gain": 0.24,
+      "max": 3,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "debris.fall": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/debris_fall_01.wav"
+      ],
+      "category": "impact",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "generator.destroy": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/generator_destroy_01.wav"
+      ],
+      "category": "impact",
+      "channel": "sfx",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "explosion.far": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_far_01.wav"
+      ],
+      "category": "impact",
+      "channel": "sfx",
+      "gain": 0.9,
+      "max": 2,
+      "priority": 70,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "ui.blackout": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_blackout_01.wav"
+      ],
+      "category": "warning",
+      "channel": "ui",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 110,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "ui.restore": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_restore_01.wav"
+      ],
+      "category": "warning",
+      "channel": "ui",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 110,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "ui.boss": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_boss_01.wav"
+      ],
+      "category": "warning",
+      "channel": "ui",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 110,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    },
+    "ui.gameOver": {
+      "files": [
+        "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_gameOver_01.wav"
+      ],
+      "category": "warning",
+      "channel": "ui",
+      "gain": 0.65,
+      "max": 2,
+      "priority": 110,
+      "cooldown": 0.1,
+      "pitch": 0,
+      "rate": 1
+    }
+  },
+  "music": {
+    "menu": {
+      "source": "/assets/audio/music/main_menu.mp3",
+      "bpmEstimate": 85.714,
+      "beatConfidence": 0.315,
+      "loopStart": 30.84,
+      "loopEnd": 165.24,
+      "bars": 48,
+      "crossfade": 0.16,
+      "gain": 0.38,
+      "method": "intro once; onset-grid candidate with spectral/energy boundary matching; sample-scheduled equal-power overlap",
+      "limitation": "beat and phrase boundaries are numerical candidates; not perceptually approved"
+    },
+    "combat": {
+      "source": "/assets/audio/music/gameplay.mp3",
+      "bpmEstimate": 68.966,
+      "beatConfidence": 0.224,
+      "loopStart": 31.35,
+      "loopEnd": 142.71,
+      "bars": 32,
+      "crossfade": 0.16,
+      "gain": 0.32,
+      "method": "intro once; onset-grid candidate with spectral/energy boundary matching; sample-scheduled equal-power overlap",
+      "limitation": "beat and phrase boundaries are numerical candidates; not perceptually approved"
+    }
+  },
+  "missing": [],
+  "unused": [],
+  "review": "83 active effects plus two unchanged music tracks consolidated. GL6 detonation regenerated once, 1.20s; subjective listening approval pending.",
+  "generation": {
+    "directory": "/assets/audio/sfx",
+    "count": 83,
+    "request_max_seconds": 5,
+    "raw_preserved": true,
+    "recovery_archive": "art/library-production/audio-cleanup-2026-10-18/previous-audio.tar.gz"
+  },
+  "production": {
+    "source": "New ElevenLabs text-to-sound-effects outputs; original banks retained in place",
+    "generation_calls": 168,
+    "active_events": 133,
+    "variation_outputs": 35,
+    "spent_credits": 1988,
+    "user_credit_cap": 8195,
+    "billing_evidence": "art/cinematic-2026-10-26/audio-generation-ledger.json",
+    "sample_rate": 48000,
+    "channels": 1,
+    "format": "PCM16 WAV",
+    "music": "unchanged"
+  }
+}

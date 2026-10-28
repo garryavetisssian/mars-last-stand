@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {pointerNDC,AimInput} from '../src/aimInput.ts';
+test('aim uses canvas CSS bounds independent of backing pixel ratio',()=>{assert.deepEqual(pointerNDC(500,350,{left:100,top:50,width:800,height:600}),{x:0,y:0});assert.deepEqual(pointerNDC(100,50,{left:100,top:50,width:800,height:600}),{x:-1,y:1});assert.deepEqual(pointerNDC(900,650,{left:100,top:50,width:800,height:600}),{x:1,y:-1});assert.deepEqual(pointerNDC(300,200,{left:100,top:50,width:400,height:300}),{x:0,y:0});});
+
+test('initial aim stays centered before the first pointer event',()=>{let mapped;const input=new AimInput({getBoundingClientRect:()=>({left:100,top:50,width:800,height:600})} as any,{style:{}} as any,(x,y)=>mapped={x,y});input.resize();assert.deepEqual(mapped,{x:0,y:0});});

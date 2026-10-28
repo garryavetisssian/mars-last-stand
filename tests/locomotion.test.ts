@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {directionalLocomotion} from '../src/locomotion.ts';
+test('aim-relative movement selects genuine side and back cycles',()=>{assert.equal(directionalLocomotion(-7,0).StrafeLeft,1);assert.equal(directionalLocomotion(7,0).StrafeRight,1);assert.equal(directionalLocomotion(0,-7).Backpedal,1);assert.equal(directionalLocomotion(0,7).Run,1);assert.equal(directionalLocomotion(0,0).Idle,1);});
+test('diagonal locomotion blends weights without increasing playback weight',()=>{for(const [x,z]of [[4,4],[-4,4],[-4,-4],[4,-4]]){const weights=directionalLocomotion(x,z);assert.equal(Object.values(weights).reduce((a,b)=>a+b,0),1);assert.equal(Object.values(weights).filter(n=>n===.5).length,2);}});

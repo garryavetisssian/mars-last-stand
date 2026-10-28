@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Large Reinforced Crate — Validation</title><div id="app"></div><aside style="position:fixed;left:20px;top:80px;z-index:99;background:#142433;padding:14px;color:white;font:12px monospace;max-width:450px"><button id="verify" style="padding:12px">Verify crate gameplay</button><button id="inspect" style="padding:12px">Inspect loaded crate</button><button id="benchmark">Measure 120 frames</button><button id="hide">Hide validation panel</button><pre id="result" style="white-space:pre-wrap"></pre></aside><script type="module">
+import '../src/main.ts';
+import {crateTest} from '../src/crateTest.ts';
+document.getElementById('hide').onclick=()=>document.querySelector('aside').style.display='none';
+const q=window.marsQA,out=document.getElementById('result');
+function pause(){window.dispatchEvent(new KeyboardEvent('keydown',{code:'Escape'}));window.dispatchEvent(new KeyboardEvent('keyup',{code:'Escape'}));}
+function fixture(){if(!crateTest.ready)throw new Error(crateTest.error||'Asset still loading; open this page with ?crateTest=1');q.start();q.step(3.1);return crateTest.cover;}
+document.getElementById('inspect').onclick=()=>{try{const c=fixture();q.marine.position.set(c.x,c.h,c.z);q.step(.02);pause();document.getElementById('overlay').style.visibility='hidden';document.querySelector('aside').style.top='130px';out.textContent=JSON.stringify({loaded:crateTest.metrics,render:q.renderInfo()},null,2);}catch(e){out.textContent=String(e);}};
+document.getElementById('benchmark').onclick=async()=>{q.start();q.step(.02);pause();const samples=[];let last;await new Promise(resolve=>{function frame(t){if(last!==undefined)samples.push(t-last);last=t;if(samples.length<120)requestAnimationFrame(frame);else resolve();}requestAnimationFrame(frame);});samples.sort((a,b)=>a-b);out.textContent=JSON.stringify({crate:crateTest.ready,frames:120,meanMs:samples.reduce((a,b)=>a+b,0)/120,p95Ms:samples[113],render:q.renderInfo()},null,2);};
+document.getElementById('verify').onclick=()=>{try{
+ const c=fixture(),checks={};q.marine.position.set(c.x,3,c.z);q.step(1);checks.topLanding=Math.abs(q.get().position[1]-1.3)<.001;
+ window.dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));q.step(.2);checks.jumpFromTop=q.get().position[1]>1.3;window.dispatchEvent(new KeyboardEvent('keyup',{code:'Space'}));q.step(1);checks.standingAgain=Math.abs(q.get().position[1]-1.3)<.001;
+ q.marine.position.set(c.x,0,c.z-c.d/2-1);q.keys.add('KeyS');q.step(.35);q.keys.clear();checks.sideBlocks=q.marine.position.z<c.z-c.d/2;
+ // A real running jump crosses the side and lands on this collider, rather than teleporting onto it.
+ q.start();q.step(3.1);q.marine.position.set(c.x,0,c.z+1.6);q.keys.add('KeyW');window.dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));q.step(.38);q.keys.clear();window.dispatchEvent(new KeyboardEvent('keyup',{code:'Space'}));q.step(.7);checks.jumpOntoTop=Math.abs(q.marine.position.y-c.h)<.001;
+ const enemy=q.spawn(0);enemy.position.set(c.x,0,c.z-c.d/2-1);q.step(2);checks.enemyReachesTop=Math.abs(enemy.position.y-c.h)<.001;
+ // Fire the real rifle into the long face; screen aim comes from the game's camera.
+ q.start();q.step(3.1);q.marine.position.set(c.x,0,c.z+4);q.step(.05);const point=q.marine.position.clone().set(c.x,0,c.z),screen=q.project(point);window.dispatchEvent(new MouseEvent('mousemove',{clientX:(screen.x*.5+.5)*innerWidth,clientY:(-.5*screen.y+.5)*innerHeight}));q.setFire(true);q.step(.5);q.setFire(false);checks.rifleImpacts=c.hp<350;checks.coverStillSolid=c.hp>0&&q.arena.blocked(c.x,c.z,.55);
+ q.explode(q.marine.position.clone().set(c.x,1,c.z),5,10000,false);checks.destroyedCoverOpens=c.hp<=0&&!q.arena.blocked(c.x,c.z,.55);q.start();checks.restartRestores=c.hp===350&&c.mesh.visible;
+ out.textContent=JSON.stringify({checks,allPassed:Object.values(checks).every(Boolean),asset:crateTest.metrics,render:q.renderInfo()},null,2);q.step(.02);pause();
+ }catch(e){out.textContent=String(e);}};
+</script></html>

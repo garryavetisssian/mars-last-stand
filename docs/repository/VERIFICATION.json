@@ -1,0 +1,13 @@
+{
+  "trackedCandidateCount": 172,
+  "candidateBytes": 1209748,
+  "findings": [],
+  "scope": "Pattern and file-type review; not proof of copyright clearance or absence of all possible secrets",
+  "tests": "156 automated tests passed",
+  "typecheck": "passed",
+  "productionBuild": "passed; existing chunk-size warning",
+  "runtimeChanges": "none",
+  "assetPolicy": "611 runtime binaries kept locally; not staged because rights remain unresolved",
+  "github": "No authenticated GitHub CLI/API credential was found; no remote created or pushed",
+  "license": "No open-source license selected"
+}

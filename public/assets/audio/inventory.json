@@ -1,0 +1,1682 @@
+[
+  {
+    "filename": "weapon_SP18_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_01.wav",
+    "event": "weapon.SP18.fire",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "01ec30de2c6ec2b0d0fdb6592398aa33cf9abe2e917b906b562fd9fd4c83e4da"
+  },
+  {
+    "filename": "weapon_SP18_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_02.wav",
+    "event": "weapon.SP18.fire",
+    "variant": 2,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a59f9f0581824f0695ec0cf4a5a859e3e994e6a95e6a9a6b16cf1d22227ed38b"
+  },
+  {
+    "filename": "weapon_SP18_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_03.wav",
+    "event": "weapon.SP18.fire",
+    "variant": 3,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "db9fcadbe068930cf1afe2e8477363c459e86d1bda4df7e18cf9d4f1763c34a6"
+  },
+  {
+    "filename": "weapon_SP18_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_reload_01.wav",
+    "event": "weapon.SP18.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a755edbfe6e671c3293cdae85e2d7b375236f2a16dc293a25b3fa55a0c19d687"
+  },
+  {
+    "filename": "weapon_SP18_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_empty_01.wav",
+    "event": "weapon.SP18.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2980840161083493576b3e1bb95e14db0d5549b6c41d7d6d09ed96600aee31b7"
+  },
+  {
+    "filename": "weapon_AR01_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_01.wav",
+    "event": "weapon.AR01.fire",
+    "variant": 1,
+    "target_seconds": 0.48,
+    "loop": false,
+    "channels": 1,
+    "sha256": "86dc00e075ba462c633432936daf2f4e1f08757e7016155d676e091c9ecd06c1"
+  },
+  {
+    "filename": "weapon_AR01_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_02.wav",
+    "event": "weapon.AR01.fire",
+    "variant": 2,
+    "target_seconds": 0.48,
+    "loop": false,
+    "channels": 1,
+    "sha256": "babef1ec6f429d25817741b751f07674ba17b4f59d6b91c91d67afc46cf75032"
+  },
+  {
+    "filename": "weapon_AR01_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_03.wav",
+    "event": "weapon.AR01.fire",
+    "variant": 3,
+    "target_seconds": 0.48,
+    "loop": false,
+    "channels": 1,
+    "sha256": "99bb948acc1e0bdf1f4627564e7b470ea9d0acd0d1b73d6169e48552df171d40"
+  },
+  {
+    "filename": "weapon_AR01_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_reload_01.wav",
+    "event": "weapon.AR01.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "319b8281e0e34f489cfb2b64e47fe75927dd54916663434ebc958c99364e051a"
+  },
+  {
+    "filename": "weapon_AR01_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_empty_01.wav",
+    "event": "weapon.AR01.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "af1774f427226205b006c589ef4d0406872cc44f1e54b9c64d9515e7ab11299f"
+  },
+  {
+    "filename": "weapon_VPR7_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_01.wav",
+    "event": "weapon.VPR7.fire",
+    "variant": 1,
+    "target_seconds": 0.28,
+    "loop": false,
+    "channels": 1,
+    "sha256": "cc0a07f19a743e1aa2a86c9269c88c9f7dc59c31cbf769641c30fc360a58ba7a"
+  },
+  {
+    "filename": "weapon_VPR7_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_02.wav",
+    "event": "weapon.VPR7.fire",
+    "variant": 2,
+    "target_seconds": 0.28,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ae4999280c52488b272ecd3efb7601c03cd00a92bad82b061553ff52496869a2"
+  },
+  {
+    "filename": "weapon_VPR7_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_03.wav",
+    "event": "weapon.VPR7.fire",
+    "variant": 3,
+    "target_seconds": 0.28,
+    "loop": false,
+    "channels": 1,
+    "sha256": "653e5fc01cd023923e03b73109d46b6f740239b7990cd618d9362a925c29add2"
+  },
+  {
+    "filename": "weapon_VPR7_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_reload_01.wav",
+    "event": "weapon.VPR7.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "acb83972d6df4ae9c7e04243794ae11c7e7e4e6c668ab9c5b0aa1b0a2617935a"
+  },
+  {
+    "filename": "weapon_VPR7_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_empty_01.wav",
+    "event": "weapon.VPR7.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "c23efcebc8125e49023305dbda1dc89761510430a0618f72eda458ab02a21933"
+  },
+  {
+    "filename": "weapon_BRK12_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_01.wav",
+    "event": "weapon.BRK12.fire",
+    "variant": 1,
+    "target_seconds": 1.05,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0f609407436c0d93bb35a062afc0cfea9d40b836d290951caf58fd300d8391b8"
+  },
+  {
+    "filename": "weapon_BRK12_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_02.wav",
+    "event": "weapon.BRK12.fire",
+    "variant": 2,
+    "target_seconds": 1.05,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e76d064775e48e367496f0b02ecbec7637e30ef4402ef7469f8f03c4571a92c1"
+  },
+  {
+    "filename": "weapon_BRK12_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_03.wav",
+    "event": "weapon.BRK12.fire",
+    "variant": 3,
+    "target_seconds": 1.05,
+    "loop": false,
+    "channels": 1,
+    "sha256": "dd5455ff8fd9ce40104fd37097e44934e5baffa6d99d862feeda9bd5d6c38406"
+  },
+  {
+    "filename": "weapon_BRK12_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_reload_01.wav",
+    "event": "weapon.BRK12.reload",
+    "variant": 1,
+    "target_seconds": 0.48,
+    "loop": false,
+    "channels": 1,
+    "sha256": "379edf6eaa47b89a12428bc1e3484123e0df14b942f42a2ce3372a226d70f541"
+  },
+  {
+    "filename": "weapon_PX9_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_01.wav",
+    "event": "weapon.PX9.fire",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b2bf3742164998c96580dfec19348ba8e1138cd535aee3aba7f473d974dc9fb5"
+  },
+  {
+    "filename": "weapon_PX9_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_02.wav",
+    "event": "weapon.PX9.fire",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "eb7cd5b727dff06c3b078572e2226f3d97dd11620447214fae31505a2e8754fe"
+  },
+  {
+    "filename": "weapon_PX9_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_03.wav",
+    "event": "weapon.PX9.fire",
+    "variant": 3,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "5778a7de435eca75131c3758e7f6225aa9780f7f808d68f75b904df9c8167145"
+  },
+  {
+    "filename": "weapon_PX9_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_reload_01.wav",
+    "event": "weapon.PX9.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "9aa57adf248e3e08bed7a4a2756bcaad3d4da60c33a05a2d55416273a2167e1e"
+  },
+  {
+    "filename": "weapon_HX40_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_01.wav",
+    "event": "weapon.HX40.fire",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2402861a690b0672231edba510a59a2e2d9ded83321a6fff7c195302767a2af6"
+  },
+  {
+    "filename": "weapon_HX40_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_02.wav",
+    "event": "weapon.HX40.fire",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "75e93f3f980e3089c408ee4dd089e606c6c8192fc5a65b5d644adbfcfef1d6d2"
+  },
+  {
+    "filename": "weapon_HX40_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_03.wav",
+    "event": "weapon.HX40.fire",
+    "variant": 3,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "058af8e270b99c611f3543b0c51baf14a3a965080fbe6e5333b8e9755268bf8e"
+  },
+  {
+    "filename": "weapon_HX40_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_reload_01.wav",
+    "event": "weapon.HX40.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0488b0197be937fb2120c4b65ec7c32242ca724f382a00bdcb98fd39103b601c"
+  },
+  {
+    "filename": "weapon_GL6_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_01.wav",
+    "event": "weapon.GL6.fire",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e8ddda15610a240a0194e90d875ba6fab0b761fec76797f51c5bcc42d8388440"
+  },
+  {
+    "filename": "weapon_GL6_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_02.wav",
+    "event": "weapon.GL6.fire",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "1fc7cc0d0e645ad4e234e6d9934ea6c8c40bacba3510dda7dcf33191856a205d"
+  },
+  {
+    "filename": "weapon_GL6_fire_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_03.wav",
+    "event": "weapon.GL6.fire",
+    "variant": 3,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "6235c5cf82e260d017be32fbfd6fff5fb36ad1b6621cf7a3196163bbe2e6278e"
+  },
+  {
+    "filename": "weapon_GL6_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_reload_01.wav",
+    "event": "weapon.GL6.reload",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e1c8a6bcf15c710339a691e5e17d4a3dc3abaeef0a054c7806c0487c711569b1"
+  },
+  {
+    "filename": "weapon_OMEGA6_fire_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_01.wav",
+    "event": "weapon.OMEGA6.fire",
+    "variant": 1,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e3d6d39d88ae60ea4a796c338c6dfcedc859466650d5fbb8263309e2747d3e99"
+  },
+  {
+    "filename": "weapon_OMEGA6_fire_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_02.wav",
+    "event": "weapon.OMEGA6.fire",
+    "variant": 2,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "acd02c9a78512cb4c97d25e8f04088c34fce4783b25806832e52363b44758b6f"
+  },
+  {
+    "filename": "weapon_OMEGA6_reload_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_reload_01.wav",
+    "event": "weapon.OMEGA6.reload",
+    "variant": 1,
+    "target_seconds": 3.0,
+    "loop": false,
+    "channels": 1,
+    "sha256": "3946eae31297a072dcc2c2823729bdd94c416d15e0af1a42dbe1bee97490b1bc"
+  },
+  {
+    "filename": "weapon_OMEGA6_charge_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_charge_01.wav",
+    "event": "weapon.OMEGA6.charge",
+    "variant": 1,
+    "target_seconds": 0.75,
+    "loop": false,
+    "channels": 1,
+    "sha256": "d35b767e0cad5c6086206ebef1e60a47879eef0e75337189be6757e224d6c68d"
+  },
+  {
+    "filename": "weapon_BRK12_pump_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_pump_01.wav",
+    "event": "weapon.BRK12.pump",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b55b253fb6e31f16c7d569cb910e3749a507904604a35d8b9c1f0bd5d29f1325"
+  },
+  {
+    "filename": "weapon_SP18_finish_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_finish_01.wav",
+    "event": "weapon.SP18.finish",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e286a49edc6885096f0c5c273190cb0ffe9a2d8f27a0828238c8cb611c35bf88"
+  },
+  {
+    "filename": "weapon_switch_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_switch_01.wav",
+    "event": "weapon.switch",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8f1f7fb979b681f8abe3c718bb42a0034a14f12eee564ee525b87571d14efc6e"
+  },
+  {
+    "filename": "weapon_HX40_impact_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_impact_01.wav",
+    "event": "weapon.HX40.impact",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "16dce1b6d3ebb7cfb631d337aaf0448189b901bf0ec5ca2882ccfaacabe09b7d"
+  },
+  {
+    "filename": "weapon_GL6_impact_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_impact_01.wav",
+    "event": "weapon.GL6.impact",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "edf070b4a6ca4e3a5ef2a6fbe44ce2801fdbfb8486be400ad17a13da26e320ad"
+  },
+  {
+    "filename": "weapon_OMEGA6_impact_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_impact_01.wav",
+    "event": "weapon.OMEGA6.impact",
+    "variant": 1,
+    "target_seconds": 3.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8a30dc86c26408fdb1dd5fb17b4f3278382498efae04d92a4343f2ecb7287bdc"
+  },
+  {
+    "filename": "player_step_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_01.wav",
+    "event": "player.step",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "773cb94eb20147b362d937c85b992aac4534a93b81143505c0fba55156309d68"
+  },
+  {
+    "filename": "player_step_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_02.wav",
+    "event": "player.step",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f572378ebd8aec7a9b7600bbbcb4d84a60f00c7cb724ebc8db362a3359a0db42"
+  },
+  {
+    "filename": "player_step_03.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_03.wav",
+    "event": "player.step",
+    "variant": 3,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "d8d6a3adea7daceb77ff1ed769595e354d98a571bc84da9602eed9e7f41a0114"
+  },
+  {
+    "filename": "player_step_metal_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_metal_01.wav",
+    "event": "player.step.metal",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f80e1598baa5286698720466fdf0a8f06ad0a1138084633dc55a1817520e34ab"
+  },
+  {
+    "filename": "player_step_rock_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_rock_01.wav",
+    "event": "player.step.rock",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "fee30b45d82f4fbded893bccbca7292da64a3d8931724077397cfa862c466227"
+  },
+  {
+    "filename": "player_step_concrete_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_concrete_01.wav",
+    "event": "player.step.concrete",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ed9e3b59439fba43b0adac3d110efde10ad2818a7e21e16d1fc8b63bfe8b9cb0"
+  },
+  {
+    "filename": "player_sprint_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_sprint_01.wav",
+    "event": "player.sprint",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f9e4fefd22641599ed16096cf9489689e817b05a2034d33f43c81e3461d1a4ca"
+  },
+  {
+    "filename": "player_jump_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_jump_01.wav",
+    "event": "player.jump",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "9b79efb303e873d79d30859115475d6d5baf06877fa40a0eaafb10c646a0d703"
+  },
+  {
+    "filename": "player_land_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_01.wav",
+    "event": "player.land",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "11516f77d54a91d7dbaeee501e322c95a8b939281d3510249dc91c6d071ac6aa"
+  },
+  {
+    "filename": "player_land_heavy_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_heavy_01.wav",
+    "event": "player.land.heavy",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "79896e3d21650c6b929d9f883f4807362144bd691cefd47750616d9c2ed0b087"
+  },
+  {
+    "filename": "player_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_01.wav",
+    "event": "player.hurt",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "fa9b92f292d89cd3dc1dc7153e20f3d3041c3c8a7fd435ada6e9a5752e87011a"
+  },
+  {
+    "filename": "player_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_02.wav",
+    "event": "player.hurt",
+    "variant": 2,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "99ecadc4ab313af322d8daf70473fe78a6436dd5e6a60d26dbf437463c3aa2c5"
+  },
+  {
+    "filename": "player_armor_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_armor_01.wav",
+    "event": "player.armor",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "3a604d3ff7c1cbe76f35664bcd7dbca78a44cc12c489205e74ab1dc6ec444fe3"
+  },
+  {
+    "filename": "player_shieldBreak_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_shieldBreak_01.wav",
+    "event": "player.shieldBreak",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ab7b06c1de0df8c54c3ed54b3de19226ff5f6cc6a85a6a4f656789b2c2713469"
+  },
+  {
+    "filename": "player_lowHealth_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_lowHealth_01.wav",
+    "event": "player.lowHealth",
+    "variant": 1,
+    "target_seconds": 0.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e2bfd4a1e3de3a31563445002eb07522aa1304a9afe023080a7222d0a6596fa7"
+  },
+  {
+    "filename": "player_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_death_01.wav",
+    "event": "player.death",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ddb574676dedfbf12b4d9900a8bf7ba31c5683d685ed3801ba52dc5ae0ba5c54"
+  },
+  {
+    "filename": "player_grenade_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_grenade_01.wav",
+    "event": "player.grenade",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "9b13901e6cdb1dd613b5bb5e6577b9b5371828881bc6efac211f414aedb1449e"
+  },
+  {
+    "filename": "cover_hit_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_hit_01.wav",
+    "event": "cover.hit",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f5dee2ae18fe82fe59926666f4114861aa657e9edc99843fbd3fb7f7e8fed3c1"
+  },
+  {
+    "filename": "cover_rock_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_rock_01.wav",
+    "event": "cover.rock",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a06971c03ea15947be1e082c594d91844f315aa42ebbc4bb6c813a9a1b3665d4"
+  },
+  {
+    "filename": "cover_destroy_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_destroy_01.wav",
+    "event": "cover.destroy",
+    "variant": 1,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "47e6b8c0241188ebc7e599cec6760d25fc0eddc2388504b44703e5bd174dc9f5"
+  },
+  {
+    "filename": "enemy_hit_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_hit_01.wav",
+    "event": "enemy.hit",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f98958b3f4055b1590c28d29fee152d7e8a9861fefeee87c4efbc66e856682a4"
+  },
+  {
+    "filename": "explosion_grenade_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_grenade_01.wav",
+    "event": "explosion.grenade",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "5f4ad176b6eb613bf36e2757bfd0d05af818107e8ee95624a887be8302f1631a"
+  },
+  {
+    "filename": "explosion_environment_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_environment_01.wav",
+    "event": "explosion.environment",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "76a4339c186629ee608170f8f2d2b34b49d571518d9659286b85683839800b04"
+  },
+  {
+    "filename": "explosion_bombardier_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_bombardier_01.wav",
+    "event": "explosion.bombardier",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "7348ad0ee8b0094d41fe10a1b2e1e2cb40e0b73fe096d1d09424182089428376"
+  },
+  {
+    "filename": "ui_select_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_select_01.wav",
+    "event": "ui.select",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "59000163c9c6c1f2a4abc997cc078bd74465e7407dc73db52317801a7e1f1f5f"
+  },
+  {
+    "filename": "ui_confirm_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_confirm_01.wav",
+    "event": "ui.confirm",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "9553f987c971ae1da96647b09529fedfebf275a0770425c7ae6468e5344c6710"
+  },
+  {
+    "filename": "ui_pause_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_pause_01.wav",
+    "event": "ui.pause",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "1036feec0eb8ef4a77cf270c6009d68749bbccef7cee0f674565034565e7f329"
+  },
+  {
+    "filename": "ui_unlock_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_unlock_01.wav",
+    "event": "ui.unlock",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "82fc117868eaa4c4e547e2189380e98dcada56ef1429e2e4e1342e47151b6abe"
+  },
+  {
+    "filename": "ui_waveStart_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveStart_01.wav",
+    "event": "ui.waveStart",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "312f6d5bd2b7bde121c517a019881385cb112f9d3bd6d88986ecda692b5e78df"
+  },
+  {
+    "filename": "ui_waveComplete_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveComplete_01.wav",
+    "event": "ui.waveComplete",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "129517bc6e03e8bef859294fb16729b8d09d585e9af19bca44fa2f554301272b"
+  },
+  {
+    "filename": "pickup_ammo_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_ammo_01.wav",
+    "event": "pickup.ammo",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0e74c73c674afd285cc9aaf18e497fccb7b0b71b4f458ac6209555ef3041be0a"
+  },
+  {
+    "filename": "pickup_armor_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_armor_01.wav",
+    "event": "pickup.armor",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "da8da4c4ab25b1a552bedbac6655aa048f029e2d68fdeff31079ac4a33fe6942"
+  },
+  {
+    "filename": "pickup_grenade_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_grenade_01.wav",
+    "event": "pickup.grenade",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "25fdeb7642f00db2297995e7419ca9f3372b6496424013da03fe7604684da017"
+  },
+  {
+    "filename": "pickup_health_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_health_01.wav",
+    "event": "pickup.health",
+    "variant": 1,
+    "target_seconds": 0.35,
+    "loop": false,
+    "channels": 1,
+    "sha256": "249f0f470b914c6b09e067b1d002a352dc08299537f581af9125c4f545469081"
+  },
+  {
+    "filename": "enemy_RAVAGER_attack_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_01.wav",
+    "event": "enemy.RAVAGER.attack",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e36cf35806bd9f8e42bfefe549138505d9d4be3fd8b88a6386869c7170ca4c3c"
+  },
+  {
+    "filename": "enemy_RAVAGER_attack_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_02.wav",
+    "event": "enemy.RAVAGER.attack",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b63ca1dcdfd68f43a1c4b8573c0316a3dd20b70c80f5a328212d951fddfce8bf"
+  },
+  {
+    "filename": "enemy_RAVAGER_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_death_01.wav",
+    "event": "enemy.RAVAGER.death",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "41262445d1716d3e3d90b46d0d4140f061fb267916889186baf481dfb7fdb727"
+  },
+  {
+    "filename": "enemy_PHANTOM_attack_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_01.wav",
+    "event": "enemy.PHANTOM.attack",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "32a1d51b473913138cbabcb60d9e7eb24190839cfd2866f89f3555a0de330c2b"
+  },
+  {
+    "filename": "enemy_PHANTOM_attack_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_02.wav",
+    "event": "enemy.PHANTOM.attack",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "af25e4d8bedcb1efc627784a170d2d71385d29bbb812bda80ef0392f9e6bd30f"
+  },
+  {
+    "filename": "enemy_PHANTOM_vocal_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_vocal_01.wav",
+    "event": "enemy.PHANTOM.vocal",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "418f90bbf33d9e82ee97699773e8b752c0da0c960d54edfc174243fc7865ae67"
+  },
+  {
+    "filename": "enemy_SPITTER_attack_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_01.wav",
+    "event": "enemy.SPITTER.attack",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0e7a28a7dc979596d5cfcae172929502bd46d1e1cc15cbc5329c9f307e6926a7"
+  },
+  {
+    "filename": "enemy_SPITTER_attack_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_02.wav",
+    "event": "enemy.SPITTER.attack",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "790c8ff6f94dac990e7c775ed3a086a2f1b49bb582f3ff9427d57de74be8f585"
+  },
+  {
+    "filename": "enemy_SPITTER_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_death_01.wav",
+    "event": "enemy.SPITTER.death",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2ec0aa549c569b18376bbc255951a8a7582022780afd2d208720d7f2f8efdf20"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_attack_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_01.wav",
+    "event": "enemy.BOMBARDIER.attack",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ae9d3d0962cf2488dff70c4a1a4eee778428d1dcfa16e0253dc6b9da153c9192"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_attack_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_02.wav",
+    "event": "enemy.BOMBARDIER.attack",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "606b65da33711ce2a50e20e956aebbd8a7ebaf878f94b4a16712413ce330dbd9"
+  },
+  {
+    "filename": "enemy_REAPER_attack_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_01.wav",
+    "event": "enemy.REAPER.attack",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ab179edee827f72635de7f29e79385ac61c3ee01225bca9906d1abbe76f7eb29"
+  },
+  {
+    "filename": "enemy_REAPER_attack_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_02.wav",
+    "event": "enemy.REAPER.attack",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "9ac92d3a79c276f32dff37228883649ffeb678e2aed7d5ad91976cbf53cafc23"
+  },
+  {
+    "filename": "enemy_REAPER_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_death_01.wav",
+    "event": "enemy.REAPER.death",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "1541ecfe3d5a112c9529d1975b93ee51cc4b694123874caeb0e34a41a38a0f1f"
+  },
+  {
+    "filename": "ambience_mars_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_mars_01.wav",
+    "event": "ambience.mars",
+    "variant": 1,
+    "target_seconds": 4.0,
+    "loop": true,
+    "channels": 1,
+    "sha256": "03b583663ae9e155db71fc41d549973228ebe0577c9906514e9a55119d481e47"
+  },
+  {
+    "filename": "ambience_machinery_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_machinery_01.wav",
+    "event": "ambience.machinery",
+    "variant": 1,
+    "target_seconds": 4.0,
+    "loop": true,
+    "channels": 1,
+    "sha256": "f8302ce261a3d794cebad5f20e1c6d05bd30de816d1ff557a9cdcc755c426c1d"
+  },
+  {
+    "filename": "cover_break_metal_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_metal_01.wav",
+    "event": "cover.break.metal",
+    "variant": 1,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ba2e99bfcf389763984537a0fbbeb92c2dab3887f8172b405115555bc0691511"
+  },
+  {
+    "filename": "cover_break_concrete_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_concrete_01.wav",
+    "event": "cover.break.concrete",
+    "variant": 1,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "4f868d239cc81ad694aea2149e0c8ba7f352d6085d4e584a537ef6d5f088988e"
+  },
+  {
+    "filename": "player_dodge_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/player_dodge_01.wav",
+    "event": "player.dodge",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0f7c77517c541d6f2e59e1a88c4856d4aeca820542894ab5cd4d1abc62be2a74"
+  },
+  {
+    "filename": "enemy_PHANTOM_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_death_01.wav",
+    "event": "enemy.PHANTOM.death",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "40c208d0921e02c22efbea8f6804912553adf2b9dac6b9706e7799e74d9b3b6e"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_death_01.wav",
+    "event": "enemy.BOMBARDIER.death",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0c5020b5c6658e733667c6f433189a7164d7bbdbf121e8bdaf3be5398f25e6dd"
+  },
+  {
+    "filename": "weapon_BRK12_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_empty_01.wav",
+    "event": "weapon.BRK12.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2765f7ef25922766c91d9faf690bf2e8f14ae310c5a8a6cc95ebeb8c565230a5"
+  },
+  {
+    "filename": "weapon_PX9_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_empty_01.wav",
+    "event": "weapon.PX9.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2d03e4cd0e7cfd918c02e10d78407b012f1e06e53646e45e5422f184dfc23486"
+  },
+  {
+    "filename": "weapon_HX40_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_empty_01.wav",
+    "event": "weapon.HX40.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "829756f08974c4989d0c244e5cd2e57c81146c2bca1d119770a3b710903a86d5"
+  },
+  {
+    "filename": "weapon_GL6_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_empty_01.wav",
+    "event": "weapon.GL6.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b3a43a4042693f5fddb1c13066619c3e55eca87af81bd2596f1542b4517c24f8"
+  },
+  {
+    "filename": "weapon_OMEGA6_empty_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_empty_01.wav",
+    "event": "weapon.OMEGA6.empty",
+    "variant": 1,
+    "target_seconds": 0.16,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8888dfb867d46d4b967f485202f63cc40246f69f91e8e2023cdec4e4f87f30b9"
+  },
+  {
+    "filename": "grenade_bounce_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/grenade_bounce_01.wav",
+    "event": "grenade.bounce",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f921c42d5debda3419cd03e878bdb39f3e2e250aa0bd137559a5491b186aac9b"
+  },
+  {
+    "filename": "cover_concrete_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/cover_concrete_01.wav",
+    "event": "cover.concrete",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "6ed8ea98652377c5fe883d1bc5df715e5083c87ccd30c2422f6727d951b8ba5d"
+  },
+  {
+    "filename": "enemy_PHANTOM_reform_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_reform_01.wav",
+    "event": "enemy.PHANTOM.reform",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "03010660ec42c843c0af1f6422bc9023a5a6615d1f0ab323b766902ef6128095"
+  },
+  {
+    "filename": "enemy_HIVE_roar_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_roar_01.wav",
+    "event": "enemy.HIVE.roar",
+    "variant": 1,
+    "target_seconds": 4.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "58c132c930f3fb364525d5f534dcf1ff0491af9bd62468e26735a94c08397be0"
+  },
+  {
+    "filename": "enemy_HIVE_step_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_step_01.wav",
+    "event": "enemy.HIVE.step",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "53f3f8b16d788908e7c3f13b1b8bb2f4a9d6c0e1eca926aee46f9c47d0493248"
+  },
+  {
+    "filename": "enemy_HIVE_charge_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_charge_01.wav",
+    "event": "enemy.HIVE.charge",
+    "variant": 1,
+    "target_seconds": 1.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "cd3a880ae61bf245edfc5b53c782fafe20cd416391dbdd8ffe9c196115b2e0ae"
+  },
+  {
+    "filename": "enemy_HIVE_launch_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_launch_01.wav",
+    "event": "enemy.HIVE.launch",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "5e38e46da970c9ce9e1dc92991e67a99939db991de4d5b748d3c27a64ef24fce"
+  },
+  {
+    "filename": "enemy_HIVE_cannon_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_01.wav",
+    "event": "enemy.HIVE.cannon",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "effe7e88bd7f5df2180d606f1a7ce02b4179a2a0bde2c5e8084991ce726fdded"
+  },
+  {
+    "filename": "enemy_HIVE_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_spawn_01.wav",
+    "event": "enemy.HIVE.spawn",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "24b4216789638537b38a9a1cff52b0f6331d38f483d20eab2d5404f471ffa7e2"
+  },
+  {
+    "filename": "enemy_HIVE_melee_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_melee_01.wav",
+    "event": "enemy.HIVE.melee",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "059a71a6bf4bf9461fab8fadbc27a05dae4d4816fd01a27698b66ef1478f8fe7"
+  },
+  {
+    "filename": "enemy_HIVE_death_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_death_01.wav",
+    "event": "enemy.HIVE.death",
+    "variant": 1,
+    "target_seconds": 4.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "bcd3b2875eb6098a2783fb7442bab7711011f8f3afb35e23387ba11de59c9fba"
+  },
+  {
+    "filename": "enemy_RAVAGER_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_breath_01.wav",
+    "event": "enemy.RAVAGER.breath",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "787015a400f6d7bf8d1d201614b0296cc11b9e1ed28e12ac708890f72a288244"
+  },
+  {
+    "filename": "enemy_RAVAGER_move_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_01.wav",
+    "event": "enemy.RAVAGER.move",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "37368053580dd0b716720b34547d9bae2a32bf1a171db61fa15dea954e6074ae"
+  },
+  {
+    "filename": "enemy_RAVAGER_move_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_02.wav",
+    "event": "enemy.RAVAGER.move",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "058390745925de2585dbd0e1c3680ca2cb090b7d1bee4b07294b52b4335e4bb0"
+  },
+  {
+    "filename": "enemy_RAVAGER_prepare_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_prepare_01.wav",
+    "event": "enemy.RAVAGER.prepare",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "6ea358e237ea92c021de6005b0378a67cba77fbaffb7c8f0b9f9a82f96cc7f99"
+  },
+  {
+    "filename": "enemy_RAVAGER_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_01.wav",
+    "event": "enemy.RAVAGER.hurt",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f57ccf7c8cce2a18054d39d3b34e15eabdc3356b5d341f5efaebb0b1fc716305"
+  },
+  {
+    "filename": "enemy_RAVAGER_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_02.wav",
+    "event": "enemy.RAVAGER.hurt",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "d1474d6a852ec7465f67c72772dc4bf64b4e5d9e1ff291a93089ebf745e99e42"
+  },
+  {
+    "filename": "enemy_RAVAGER_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_spawn_01.wav",
+    "event": "enemy.RAVAGER.spawn",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8f95ad4a6385a7aee4257fcd04bbbc6e1c41040e35200c75ca41d198250b7d38"
+  },
+  {
+    "filename": "enemy_PHANTOM_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_breath_01.wav",
+    "event": "enemy.PHANTOM.breath",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "31500f9da59209682f5944ad591e7f9fb45b549146688237c31c0dc0baa8f382"
+  },
+  {
+    "filename": "enemy_PHANTOM_move_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_01.wav",
+    "event": "enemy.PHANTOM.move",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "40fed424e8c89f063984b48e8fe2bd094a77993d857db75b058f1258a314f4fc"
+  },
+  {
+    "filename": "enemy_PHANTOM_move_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_02.wav",
+    "event": "enemy.PHANTOM.move",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "4c539e108fe2f5eb2c1bbf69a055deaa6a4694acbfa34365c0c7fb758c028da9"
+  },
+  {
+    "filename": "enemy_PHANTOM_prepare_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_prepare_01.wav",
+    "event": "enemy.PHANTOM.prepare",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "97282040fb41af0314bd468468baad96af3cae913e08c1399b8e4e8774eedb66"
+  },
+  {
+    "filename": "enemy_PHANTOM_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_01.wav",
+    "event": "enemy.PHANTOM.hurt",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ea2b3d64c94acc4e60bd47854bbb3034e809d4330ff593ee46032d9153069f48"
+  },
+  {
+    "filename": "enemy_PHANTOM_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_02.wav",
+    "event": "enemy.PHANTOM.hurt",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "0683e1ba05100a958a9d1b7c8e42ab2cc4ee133ad97d26cce151527e319ab95f"
+  },
+  {
+    "filename": "enemy_PHANTOM_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_spawn_01.wav",
+    "event": "enemy.PHANTOM.spawn",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2cb5466a89803c935afd40d8faf13ab24ff65dfdae2bf88108e247368ed38dbe"
+  },
+  {
+    "filename": "enemy_SPITTER_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_breath_01.wav",
+    "event": "enemy.SPITTER.breath",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b4eabff6c8a24a8c5b40bce0b0765aa08fe1d04bb0eda16b586d4a23faa57de6"
+  },
+  {
+    "filename": "enemy_SPITTER_move_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_01.wav",
+    "event": "enemy.SPITTER.move",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "ff3d5ee9512b391721c2627d0788408fe1743334cf21acb8e4b66fcbeab4250d"
+  },
+  {
+    "filename": "enemy_SPITTER_move_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_02.wav",
+    "event": "enemy.SPITTER.move",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "868766998b8d2c768aed0c1b741784e7b005b63a7b8ed85ceb16d6ee557a5378"
+  },
+  {
+    "filename": "enemy_SPITTER_prepare_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_prepare_01.wav",
+    "event": "enemy.SPITTER.prepare",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a95fda7f5a26ed5494238b19736bd7f24af8fd1d6f1b2532add62f82a95b1ad5"
+  },
+  {
+    "filename": "enemy_SPITTER_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_01.wav",
+    "event": "enemy.SPITTER.hurt",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "df89bafaa9ec732ab919d0e98864af6859e19bb4a59a1c162be35a4aa33d1ceb"
+  },
+  {
+    "filename": "enemy_SPITTER_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_02.wav",
+    "event": "enemy.SPITTER.hurt",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "c9d22fe5b086df3e0e91af1defd63ab4c31f0a35055dbc6ad7b3394bde39f2f0"
+  },
+  {
+    "filename": "enemy_SPITTER_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_spawn_01.wav",
+    "event": "enemy.SPITTER.spawn",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "723875a31f3f887fbf54580612d3b43c9ad2708445d13ed5ad5e1a429e0090e8"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_breath_01.wav",
+    "event": "enemy.BOMBARDIER.breath",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "5f069e47d3087a705bee31df3aa42083968682b30dfdde4afe5b40dcd3e3622d"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_move_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_01.wav",
+    "event": "enemy.BOMBARDIER.move",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8960cab5dc2f8940b21bec3f55259d7bd3821e7b291921e3644bc782ca95beab"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_move_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_02.wav",
+    "event": "enemy.BOMBARDIER.move",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b213ab57e99a27229c7b7df0e0d6b62b38c680f85fd947096141630cb35791b9"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_prepare_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_prepare_01.wav",
+    "event": "enemy.BOMBARDIER.prepare",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2760f7d72abe5a7361a4f079a23998c86f1d662387ae593727b094ff872e65fb"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_01.wav",
+    "event": "enemy.BOMBARDIER.hurt",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "10533a252e41b765c6511d4400772064deef07e48a861693cc3c42dea21407c3"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_02.wav",
+    "event": "enemy.BOMBARDIER.hurt",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "8ef2d3fdcc7a24ab852deef257304c71380ab1eb806882cf0ffbe336ae7ac395"
+  },
+  {
+    "filename": "enemy_BOMBARDIER_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_spawn_01.wav",
+    "event": "enemy.BOMBARDIER.spawn",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "1c71c73736b3a1a5e0621a3eb1a306c8afcdb3635c800db0bdb8c77d7d172327"
+  },
+  {
+    "filename": "enemy_REAPER_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_breath_01.wav",
+    "event": "enemy.REAPER.breath",
+    "variant": 1,
+    "target_seconds": 1.8,
+    "loop": false,
+    "channels": 1,
+    "sha256": "309bfc18d2b37e0962cdaf1f0abae6b8bb43468d740ef8946c8134c29a279996"
+  },
+  {
+    "filename": "enemy_REAPER_move_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_01.wav",
+    "event": "enemy.REAPER.move",
+    "variant": 1,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "fd57ed8b06ad808817da39beab9604e549db3903eef17945c5e5d72689f34b1a"
+  },
+  {
+    "filename": "enemy_REAPER_move_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_02.wav",
+    "event": "enemy.REAPER.move",
+    "variant": 2,
+    "target_seconds": 0.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "5ceb36128a4462745da1bbb99a1743e8d4bb94144b352a6469f33e0f2a1da63f"
+  },
+  {
+    "filename": "enemy_REAPER_prepare_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_prepare_01.wav",
+    "event": "enemy.REAPER.prepare",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "63024246fc099d2b20537dfec7fbb6b8ae453b36121a39e664833810d3cf5144"
+  },
+  {
+    "filename": "enemy_REAPER_hurt_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_01.wav",
+    "event": "enemy.REAPER.hurt",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "88a6dd61c659cdbf5289a3c47a11805a98d62e0a8a78e13c628dc0843ab56068"
+  },
+  {
+    "filename": "enemy_REAPER_hurt_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_02.wav",
+    "event": "enemy.REAPER.hurt",
+    "variant": 2,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "4fb9d94aafa29483c26c092dfcfa4fb8a0c23e957bac8e25aea2c2971e8432aa"
+  },
+  {
+    "filename": "enemy_REAPER_spawn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_spawn_01.wav",
+    "event": "enemy.REAPER.spawn",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "c391eb2a4cca0c7d8231cb193542326dfa8560480143de29f8ed98b926a53382"
+  },
+  {
+    "filename": "enemy_RAVAGER_leap_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_leap_01.wav",
+    "event": "enemy.RAVAGER.leap",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f3cba4a44c9b397cb51ab2664496c72d7eb20fb8b76801ebe3921ffc4ca3b4e9"
+  },
+  {
+    "filename": "enemy_PHANTOM_phaseMove_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_phaseMove_01.wav",
+    "event": "enemy.PHANTOM.phaseMove",
+    "variant": 1,
+    "target_seconds": 0.9,
+    "loop": true,
+    "channels": 1,
+    "sha256": "17b3a4aa28db4652aa7d201fedb2377408c3013df2b8834581324ee8f490b975"
+  },
+  {
+    "filename": "enemy_HIVE_emerge_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_emerge_01.wav",
+    "event": "enemy.HIVE.emerge",
+    "variant": 1,
+    "target_seconds": 4.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e28ce352a1aa40d81254b51e627c21f7766e5f0fbecdc43dd56496465abee7a3"
+  },
+  {
+    "filename": "enemy_HIVE_breath_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_breath_01.wav",
+    "event": "enemy.HIVE.breath",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "439f481583aca58606c593ed8ad457f57a2cf9a6229c7ef333f0400f5f36fafe"
+  },
+  {
+    "filename": "enemy_HIVE_chitin_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_chitin_01.wav",
+    "event": "enemy.HIVE.chitin",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "c7f5065009424eae28656c3b525035ee3828b91ef8c371457f3b416fbb9a906c"
+  },
+  {
+    "filename": "enemy_HIVE_pain_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_01.wav",
+    "event": "enemy.HIVE.pain",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e58710935aa85a926075228e3a012861bf2e0aeafe90d479f10cde85498ef1cf"
+  },
+  {
+    "filename": "enemy_HIVE_pain_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_02.wav",
+    "event": "enemy.HIVE.pain",
+    "variant": 2,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "1e6e44f56856ee0118148583cbe87b4baf3a085586e280b540b04e1022afe1d3"
+  },
+  {
+    "filename": "enemy_HIVE_stomp_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_stomp_01.wav",
+    "event": "enemy.HIVE.stomp",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "437bf699b5048e7e62b0bc675d8da8c7d9a494898f057c7006dba3456d1cb0fe"
+  },
+  {
+    "filename": "enemy_HIVE_rupture_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_rupture_01.wav",
+    "event": "enemy.HIVE.rupture",
+    "variant": 1,
+    "target_seconds": 4.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e19ec65376a4bc28b8e668c0326cb91c6a9c23a90dac14f5ce340ad6557acd69"
+  },
+  {
+    "filename": "acid_impact_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/acid_impact_01.wav",
+    "event": "acid.impact",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "972bac385dd6284771f16a5719cc77eb20dd221115bab2e9726b99c0881a8cca"
+  },
+  {
+    "filename": "acid_puddle_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/acid_puddle_01.wav",
+    "event": "acid.puddle",
+    "variant": 1,
+    "target_seconds": 4.0,
+    "loop": true,
+    "channels": 1,
+    "sha256": "df2d5838e1dba72514dfc4f7ce659b02e431f523700451f5aaefb5ba97d0279e"
+  },
+  {
+    "filename": "fire_ignite_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/fire_ignite_01.wav",
+    "event": "fire.ignite",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "f6468e8b9d2f0f3a1466e1f469b4882efde2e9776545341022c4dc26ee599ede"
+  },
+  {
+    "filename": "fire_burn_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/fire_burn_01.wav",
+    "event": "fire.burn",
+    "variant": 1,
+    "target_seconds": 4.0,
+    "loop": true,
+    "channels": 1,
+    "sha256": "2d646c932752bc037646cd1d12d90c8a912f8061a09f6865ca8059ee7f33185c"
+  },
+  {
+    "filename": "debris_fall_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/debris_fall_01.wav",
+    "event": "debris.fall",
+    "variant": 1,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "aab9d682042bc2e3036c02970c69f818e9a1c2cef04148b9255509024b55ff8e"
+  },
+  {
+    "filename": "generator_destroy_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/generator_destroy_01.wav",
+    "event": "generator.destroy",
+    "variant": 1,
+    "target_seconds": 2.2,
+    "loop": false,
+    "channels": 1,
+    "sha256": "2272a79b0b2f2e0a2783b82b04a22f5e5fb95a0d9c9d23c3e3069835ca9f71ae"
+  },
+  {
+    "filename": "explosion_far_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_far_01.wav",
+    "event": "explosion.far",
+    "variant": 1,
+    "target_seconds": 2.4,
+    "loop": false,
+    "channels": 1,
+    "sha256": "e0209358ff241c86a5bfb6f9e7c35cca6d8aa3812b8ec38c1f88958799200a7e"
+  },
+  {
+    "filename": "ui_blackout_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_blackout_01.wav",
+    "event": "ui.blackout",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a875646c9f40ef02096b300ec5b95ffbda29572c9e0c0874d2b4d469fda8e58c"
+  },
+  {
+    "filename": "ui_restore_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_restore_01.wav",
+    "event": "ui.restore",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "b9fd31634ef2994c991e347d94789c454864293f37dc546c3bffb83fb040e7fe"
+  },
+  {
+    "filename": "ui_boss_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_boss_01.wav",
+    "event": "ui.boss",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "3b952ba65708e3c0506b963947e4587a80fe219fe71b8becc5ed6a890830a2ef"
+  },
+  {
+    "filename": "ui_gameOver_01.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/ui_gameOver_01.wav",
+    "event": "ui.gameOver",
+    "variant": 1,
+    "target_seconds": 1.5,
+    "loop": false,
+    "channels": 1,
+    "sha256": "a5c7ff1c295c9a70bfef838a8ff3eddca24ec79c1be071488ea31f0a19bb763c"
+  },
+  {
+    "filename": "enemy_HIVE_cannon_02.wav",
+    "url": "/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_02.wav",
+    "event": "enemy.HIVE.cannon",
+    "variant": 2,
+    "target_seconds": 0.65,
+    "loop": false,
+    "channels": 1,
+    "sha256": "c8f108fb8a3bc983838b8893c64afbda1b1a1692d98388eda4654031932e0d92"
+  }
+]

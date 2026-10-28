@@ -1,0 +1,6 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {EnergyDodge,segmentDistance} from '../src/dodge.ts';
+import {Body} from '../src/platform.ts';
+test('dodge has bounded travel, active-only immunity and movement-only recharge',()=>{const d=new EnergyDodge();assert.equal(d.request(0,0),false);assert.ok(d.request(1,0));assert.equal(d.active,false);assert.equal(d.request(1,0),false);let travel=0;for(let i=0;i<60;i++)travel+=d.step(1/60).distance;assert.ok(Math.abs(travel-6)<1e-6);assert.equal(d.active,false);assert.equal(d.energy,0);d.charge(100,false);assert.equal(d.energy,0);d.charge(0,true);assert.equal(d.energy,0);for(let i=0;i<480;i++)d.charge(7/60,true);assert.equal(d.energy,100);assert.ok(d.request(1,0));d.step(.1);assert.equal(d.active,true);d.charge(100,true);assert.equal(d.energy,0);d.stop();assert.equal(d.active,false);});
+test('dodge sweep cannot tunnel through a thin structural wall',()=>{const d=new EnergyDodge(),b=new Body(),p={x:0,y:0,z:0};d.request(1,0);for(let i=0;i<60;i++){const s=d.step(1/60);b.step(p,s.distance,0,1/60,[{x:3,z:0,w:.15,d:8,h:4,hp:Infinity,structural:true}]);}assert.ok(p.x<2.5);assert.equal(p.y,0);assert.ok(segmentDistance(2,0,0,0,6,0)<.001);d.hit.add('enemy');assert.equal(d.hit.size,1);d.reset();assert.equal(d.hit.size,0);});

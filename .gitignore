@@ -1,0 +1,45 @@
+# Dependencies, build products and caches
+node_modules/
+dist/
+coverage/
+.vite/
+.cache/
+.DS_Store
+*.log
+# Credentials, local provider state and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.aws/
+.codex/
+.agents/
+.vercel/
+# Local production history, source art and raw recordings
+art/
+tools/
+HANDOFF.md
+QA.md
+AGENTS.md
+MISSION_BRIEF.md
+# Historical handoff contains local paths and uncleared derivative media
+/docs/*
+!/docs/repository/
+# Asset redistribution is not yet cleared. Keep originals on disk.
+/public/assets/*
+!/public/assets/environment-index.json
+!/public/assets/audio/
+/public/assets/audio/*
+!/public/assets/audio/manifest.json
+!/public/assets/audio/inventory.json
+/public/favicon.svg
+*.blend
+*.blend1
+*.mov
+*.webm
+*.mp4
+*.zip

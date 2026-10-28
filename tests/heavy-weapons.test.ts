@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {aimedGrenadeVelocity,weapons} from '../src/combatConfig.ts';
+test('launcher arc reaches cursor at varied distances and heights without momentum drift',()=>{for(const target of [{x:0,y:.12,z:3},{x:18,y:.12,z:16},{x:12,y:4,z:20},{x:0,y:.12,z:0}]){const origin={x:0,y:1.5,z:0},a=aimedGrenadeVelocity(origin,target);assert.ok(Math.abs(origin.x+a.x*a.time-target.x)<1e-8);assert.ok(Math.abs(origin.z+a.z*a.time-target.z)<1e-8);assert.ok(Math.abs(origin.y+a.y*a.time-8*a.time*a.time-target.y)<1e-8);}});
+test('launcher range is bounded and landing bounce is low; final weapon has no penetration and a heavy blast',()=>{const a=aimedGrenadeVelocity({x:0,y:1.5,z:0},{x:100,y:.12,z:0});assert.equal(a.x*a.time,42);const gl=weapons.find(w=>w.id==='GL6')!,omega=weapons.find(w=>w.id==='OMEGA6')!;assert.ok(gl.bounce<=.1);assert.equal(omega.penetration,0);assert.ok(omega.blast>=350&&omega.radius>=7);});

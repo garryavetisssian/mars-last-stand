@@ -1,0 +1,3671 @@
+{
+  "scope": "Local runtime binary inventory; metadata only, not a license grant",
+  "files": [
+    {
+      "path": "public/assets/.DS_Store",
+      "bytes": 6148,
+      "sha256": "5a47f740f5eba04b9a08151355cb6c89f887f7193ea86a1daf83f3dd9facc361",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/acid_impact_01.wav",
+      "bytes": 62444,
+      "sha256": "972bac385dd6284771f16a5719cc77eb20dd221115bab2e9726b99c0881a8cca",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/acid_puddle_01.wav",
+      "bytes": 384044,
+      "sha256": "df2d5838e1dba72514dfc4f7ce659b02e431f523700451f5aaefb5ba97d0279e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_machinery_01.wav",
+      "bytes": 384044,
+      "sha256": "f8302ce261a3d794cebad5f20e1c6d05bd30de816d1ff557a9cdcc755c426c1d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ambience_mars_01.wav",
+      "bytes": 384044,
+      "sha256": "03b583663ae9e155db71fc41d549973228ebe0577c9906514e9a55119d481e47",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_concrete_01.wav",
+      "bytes": 211244,
+      "sha256": "4f868d239cc81ad694aea2149e0c8ba7f352d6085d4e584a537ef6d5f088988e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_break_metal_01.wav",
+      "bytes": 211244,
+      "sha256": "ba2e99bfcf389763984537a0fbbeb92c2dab3887f8172b405115555bc0691511",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_concrete_01.wav",
+      "bytes": 62444,
+      "sha256": "6ed8ea98652377c5fe883d1bc5df715e5083c87ccd30c2422f6727d951b8ba5d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_destroy_01.wav",
+      "bytes": 211244,
+      "sha256": "47e6b8c0241188ebc7e599cec6760d25fc0eddc2388504b44703e5bd174dc9f5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_hit_01.wav",
+      "bytes": 62444,
+      "sha256": "f5dee2ae18fe82fe59926666f4114861aa657e9edc99843fbd3fb7f7e8fed3c1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/cover_rock_01.wav",
+      "bytes": 62444,
+      "sha256": "a06971c03ea15947be1e082c594d91844f315aa42ebbc4bb6c813a9a1b3665d4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/debris_fall_01.wav",
+      "bytes": 62444,
+      "sha256": "aab9d682042bc2e3036c02970c69f818e9a1c2cef04148b9255509024b55ff8e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_01.wav",
+      "bytes": 86444,
+      "sha256": "ae9d3d0962cf2488dff70c4a1a4eee778428d1dcfa16e0253dc6b9da153c9192",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_attack_02.wav",
+      "bytes": 86444,
+      "sha256": "606b65da33711ce2a50e20e956aebbd8a7ebaf878f94b4a16712413ce330dbd9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_breath_01.wav",
+      "bytes": 172844,
+      "sha256": "5f069e47d3087a705bee31df3aa42083968682b30dfdde4afe5b40dcd3e3622d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_death_01.wav",
+      "bytes": 172844,
+      "sha256": "0c5020b5c6658e733667c6f433189a7164d7bbdbf121e8bdaf3be5398f25e6dd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_01.wav",
+      "bytes": 86444,
+      "sha256": "10533a252e41b765c6511d4400772064deef07e48a861693cc3c42dea21407c3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_hurt_02.wav",
+      "bytes": 86444,
+      "sha256": "8ef2d3fdcc7a24ab852deef257304c71380ab1eb806882cf0ffbe336ae7ac395",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_01.wav",
+      "bytes": 38444,
+      "sha256": "8960cab5dc2f8940b21bec3f55259d7bd3821e7b291921e3644bc782ca95beab",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_move_02.wav",
+      "bytes": 38444,
+      "sha256": "b213ab57e99a27229c7b7df0e0d6b62b38c680f85fd947096141630cb35791b9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_prepare_01.wav",
+      "bytes": 86444,
+      "sha256": "2760f7d72abe5a7361a4f079a23998c86f1d662387ae593727b094ff872e65fb",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_BOMBARDIER_spawn_01.wav",
+      "bytes": 86444,
+      "sha256": "1c71c73736b3a1a5e0621a3eb1a306c8afcdb3635c800db0bdb8c77d7d172327",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_breath_01.wav",
+      "bytes": 144044,
+      "sha256": "439f481583aca58606c593ed8ad457f57a2cf9a6229c7ef333f0400f5f36fafe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_01.wav",
+      "bytes": 62444,
+      "sha256": "effe7e88bd7f5df2180d606f1a7ce02b4179a2a0bde2c5e8084991ce726fdded",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_cannon_02.wav",
+      "bytes": 62444,
+      "sha256": "c8f108fb8a3bc983838b8893c64afbda1b1a1692d98388eda4654031932e0d92",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_charge_01.wav",
+      "bytes": 115244,
+      "sha256": "cd3a880ae61bf245edfc5b53c782fafe20cd416391dbdd8ffe9c196115b2e0ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_chitin_01.wav",
+      "bytes": 144044,
+      "sha256": "c7f5065009424eae28656c3b525035ee3828b91ef8c371457f3b416fbb9a906c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_death_01.wav",
+      "bytes": 432044,
+      "sha256": "bcd3b2875eb6098a2783fb7442bab7711011f8f3afb35e23387ba11de59c9fba",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_emerge_01.wav",
+      "bytes": 432044,
+      "sha256": "e28ce352a1aa40d81254b51e627c21f7766e5f0fbecdc43dd56496465abee7a3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_launch_01.wav",
+      "bytes": 62444,
+      "sha256": "5e38e46da970c9ce9e1dc92991e67a99939db991de4d5b748d3c27a64ef24fce",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_melee_01.wav",
+      "bytes": 144044,
+      "sha256": "059a71a6bf4bf9461fab8fadbc27a05dae4d4816fd01a27698b66ef1478f8fe7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_01.wav",
+      "bytes": 144044,
+      "sha256": "e58710935aa85a926075228e3a012861bf2e0aeafe90d479f10cde85498ef1cf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_pain_02.wav",
+      "bytes": 144044,
+      "sha256": "1e6e44f56856ee0118148583cbe87b4baf3a085586e280b540b04e1022afe1d3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_roar_01.wav",
+      "bytes": 432044,
+      "sha256": "58c132c930f3fb364525d5f534dcf1ff0491af9bd62468e26735a94c08397be0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_rupture_01.wav",
+      "bytes": 432044,
+      "sha256": "e19ec65376a4bc28b8e668c0326cb91c6a9c23a90dac14f5ce340ad6557acd69",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_spawn_01.wav",
+      "bytes": 144044,
+      "sha256": "24b4216789638537b38a9a1cff52b0f6331d38f483d20eab2d5404f471ffa7e2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_step_01.wav",
+      "bytes": 144044,
+      "sha256": "53f3f8b16d788908e7c3f13b1b8bb2f4a9d6c0e1eca926aee46f9c47d0493248",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_HIVE_stomp_01.wav",
+      "bytes": 144044,
+      "sha256": "437bf699b5048e7e62b0bc675d8da8c7d9a494898f057c7006dba3456d1cb0fe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_01.wav",
+      "bytes": 86444,
+      "sha256": "32a1d51b473913138cbabcb60d9e7eb24190839cfd2866f89f3555a0de330c2b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_attack_02.wav",
+      "bytes": 86444,
+      "sha256": "af25e4d8bedcb1efc627784a170d2d71385d29bbb812bda80ef0392f9e6bd30f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_breath_01.wav",
+      "bytes": 172844,
+      "sha256": "31500f9da59209682f5944ad591e7f9fb45b549146688237c31c0dc0baa8f382",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_death_01.wav",
+      "bytes": 172844,
+      "sha256": "40c208d0921e02c22efbea8f6804912553adf2b9dac6b9706e7799e74d9b3b6e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_01.wav",
+      "bytes": 86444,
+      "sha256": "ea2b3d64c94acc4e60bd47854bbb3034e809d4330ff593ee46032d9153069f48",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_hurt_02.wav",
+      "bytes": 86444,
+      "sha256": "0683e1ba05100a958a9d1b7c8e42ab2cc4ee133ad97d26cce151527e319ab95f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_01.wav",
+      "bytes": 38444,
+      "sha256": "40fed424e8c89f063984b48e8fe2bd094a77993d857db75b058f1258a314f4fc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_move_02.wav",
+      "bytes": 38444,
+      "sha256": "4c539e108fe2f5eb2c1bbf69a055deaa6a4694acbfa34365c0c7fb758c028da9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_phaseMove_01.wav",
+      "bytes": 86444,
+      "sha256": "17b3a4aa28db4652aa7d201fedb2377408c3013df2b8834581324ee8f490b975",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_prepare_01.wav",
+      "bytes": 86444,
+      "sha256": "97282040fb41af0314bd468468baad96af3cae913e08c1399b8e4e8774eedb66",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_reform_01.wav",
+      "bytes": 86444,
+      "sha256": "03010660ec42c843c0af1f6422bc9023a5a6615d1f0ab323b766902ef6128095",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_spawn_01.wav",
+      "bytes": 86444,
+      "sha256": "2cb5466a89803c935afd40d8faf13ab24ff65dfdae2bf88108e247368ed38dbe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_PHANTOM_vocal_01.wav",
+      "bytes": 172844,
+      "sha256": "418f90bbf33d9e82ee97699773e8b752c0da0c960d54edfc174243fc7865ae67",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_01.wav",
+      "bytes": 86444,
+      "sha256": "e36cf35806bd9f8e42bfefe549138505d9d4be3fd8b88a6386869c7170ca4c3c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_attack_02.wav",
+      "bytes": 86444,
+      "sha256": "b63ca1dcdfd68f43a1c4b8573c0316a3dd20b70c80f5a328212d951fddfce8bf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_breath_01.wav",
+      "bytes": 172844,
+      "sha256": "787015a400f6d7bf8d1d201614b0296cc11b9e1ed28e12ac708890f72a288244",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_death_01.wav",
+      "bytes": 172844,
+      "sha256": "41262445d1716d3e3d90b46d0d4140f061fb267916889186baf481dfb7fdb727",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_01.wav",
+      "bytes": 86444,
+      "sha256": "f57ccf7c8cce2a18054d39d3b34e15eabdc3356b5d341f5efaebb0b1fc716305",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_hurt_02.wav",
+      "bytes": 86444,
+      "sha256": "d1474d6a852ec7465f67c72772dc4bf64b4e5d9e1ff291a93089ebf745e99e42",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_leap_01.wav",
+      "bytes": 86444,
+      "sha256": "f3cba4a44c9b397cb51ab2664496c72d7eb20fb8b76801ebe3921ffc4ca3b4e9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_01.wav",
+      "bytes": 38444,
+      "sha256": "37368053580dd0b716720b34547d9bae2a32bf1a171db61fa15dea954e6074ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_move_02.wav",
+      "bytes": 38444,
+      "sha256": "058390745925de2585dbd0e1c3680ca2cb090b7d1bee4b07294b52b4335e4bb0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_prepare_01.wav",
+      "bytes": 86444,
+      "sha256": "6ea358e237ea92c021de6005b0378a67cba77fbaffb7c8f0b9f9a82f96cc7f99",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_RAVAGER_spawn_01.wav",
+      "bytes": 86444,
+      "sha256": "8f95ad4a6385a7aee4257fcd04bbbc6e1c41040e35200c75ca41d198250b7d38",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_01.wav",
+      "bytes": 86444,
+      "sha256": "ab179edee827f72635de7f29e79385ac61c3ee01225bca9906d1abbe76f7eb29",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_attack_02.wav",
+      "bytes": 86444,
+      "sha256": "9ac92d3a79c276f32dff37228883649ffeb678e2aed7d5ad91976cbf53cafc23",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_breath_01.wav",
+      "bytes": 172844,
+      "sha256": "309bfc18d2b37e0962cdaf1f0abae6b8bb43468d740ef8946c8134c29a279996",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_death_01.wav",
+      "bytes": 172844,
+      "sha256": "1541ecfe3d5a112c9529d1975b93ee51cc4b694123874caeb0e34a41a38a0f1f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_01.wav",
+      "bytes": 86444,
+      "sha256": "88a6dd61c659cdbf5289a3c47a11805a98d62e0a8a78e13c628dc0843ab56068",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_hurt_02.wav",
+      "bytes": 86444,
+      "sha256": "4fb9d94aafa29483c26c092dfcfa4fb8a0c23e957bac8e25aea2c2971e8432aa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_01.wav",
+      "bytes": 38444,
+      "sha256": "fd57ed8b06ad808817da39beab9604e549db3903eef17945c5e5d72689f34b1a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_move_02.wav",
+      "bytes": 38444,
+      "sha256": "5ceb36128a4462745da1bbb99a1743e8d4bb94144b352a6469f33e0f2a1da63f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_prepare_01.wav",
+      "bytes": 86444,
+      "sha256": "63024246fc099d2b20537dfec7fbb6b8ae453b36121a39e664833810d3cf5144",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_REAPER_spawn_01.wav",
+      "bytes": 86444,
+      "sha256": "c391eb2a4cca0c7d8231cb193542326dfa8560480143de29f8ed98b926a53382",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_01.wav",
+      "bytes": 86444,
+      "sha256": "0e7a28a7dc979596d5cfcae172929502bd46d1e1cc15cbc5329c9f307e6926a7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_attack_02.wav",
+      "bytes": 86444,
+      "sha256": "790c8ff6f94dac990e7c775ed3a086a2f1b49bb582f3ff9427d57de74be8f585",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_breath_01.wav",
+      "bytes": 172844,
+      "sha256": "b4eabff6c8a24a8c5b40bce0b0765aa08fe1d04bb0eda16b586d4a23faa57de6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_death_01.wav",
+      "bytes": 172844,
+      "sha256": "2ec0aa549c569b18376bbc255951a8a7582022780afd2d208720d7f2f8efdf20",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_01.wav",
+      "bytes": 86444,
+      "sha256": "df89bafaa9ec732ab919d0e98864af6859e19bb4a59a1c162be35a4aa33d1ceb",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_hurt_02.wav",
+      "bytes": 86444,
+      "sha256": "c9d22fe5b086df3e0e91af1defd63ab4c31f0a35055dbc6ad7b3394bde39f2f0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_01.wav",
+      "bytes": 38444,
+      "sha256": "ff3d5ee9512b391721c2627d0788408fe1743334cf21acb8e4b66fcbeab4250d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_move_02.wav",
+      "bytes": 38444,
+      "sha256": "868766998b8d2c768aed0c1b741784e7b005b63a7b8ed85ceb16d6ee557a5378",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_prepare_01.wav",
+      "bytes": 86444,
+      "sha256": "a95fda7f5a26ed5494238b19736bd7f24af8fd1d6f1b2532add62f82a95b1ad5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_SPITTER_spawn_01.wav",
+      "bytes": 86444,
+      "sha256": "723875a31f3f887fbf54580612d3b43c9ad2708445d13ed5ad5e1a429e0090e8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/enemy_hit_01.wav",
+      "bytes": 86444,
+      "sha256": "f98958b3f4055b1590c28d29fee152d7e8a9861fefeee87c4efbc66e856682a4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_bombardier_01.wav",
+      "bytes": 230444,
+      "sha256": "7348ad0ee8b0094d41fe10a1b2e1e2cb40e0b73fe096d1d09424182089428376",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_environment_01.wav",
+      "bytes": 230444,
+      "sha256": "76a4339c186629ee608170f8f2d2b34b49d571518d9659286b85683839800b04",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_far_01.wav",
+      "bytes": 230444,
+      "sha256": "e0209358ff241c86a5bfb6f9e7c35cca6d8aa3812b8ec38c1f88958799200a7e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/explosion_grenade_01.wav",
+      "bytes": 230444,
+      "sha256": "5f4ad176b6eb613bf36e2757bfd0d05af818107e8ee95624a887be8302f1631a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/fire_burn_01.wav",
+      "bytes": 384044,
+      "sha256": "2d646c932752bc037646cd1d12d90c8a912f8061a09f6865ca8059ee7f33185c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/fire_ignite_01.wav",
+      "bytes": 62444,
+      "sha256": "f6468e8b9d2f0f3a1466e1f469b4882efde2e9776545341022c4dc26ee599ede",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/generator_destroy_01.wav",
+      "bytes": 211244,
+      "sha256": "2272a79b0b2f2e0a2783b82b04a22f5e5fb95a0d9c9d23c3e3069835ca9f71ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/grenade_bounce_01.wav",
+      "bytes": 38444,
+      "sha256": "f921c42d5debda3419cd03e878bdb39f3e2e250aa0bd137559a5491b186aac9b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_ammo_01.wav",
+      "bytes": 33644,
+      "sha256": "0e74c73c674afd285cc9aaf18e497fccb7b0b71b4f458ac6209555ef3041be0a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_armor_01.wav",
+      "bytes": 33644,
+      "sha256": "da8da4c4ab25b1a552bedbac6655aa048f029e2d68fdeff31079ac4a33fe6942",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_grenade_01.wav",
+      "bytes": 33644,
+      "sha256": "25fdeb7642f00db2297995e7419ca9f3372b6496424013da03fe7604684da017",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/pickup_health_01.wav",
+      "bytes": 33644,
+      "sha256": "249f0f470b914c6b09e067b1d002a352dc08299537f581af9125c4f545469081",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_armor_01.wav",
+      "bytes": 62444,
+      "sha256": "3a604d3ff7c1cbe76f35664bcd7dbca78a44cc12c489205e74ab1dc6ec444fe3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_death_01.wav",
+      "bytes": 144044,
+      "sha256": "ddb574676dedfbf12b4d9900a8bf7ba31c5683d685ed3801ba52dc5ae0ba5c54",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_dodge_01.wav",
+      "bytes": 62444,
+      "sha256": "0f7c77517c541d6f2e59e1a88c4856d4aeca820542894ab5cd4d1abc62be2a74",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_grenade_01.wav",
+      "bytes": 62444,
+      "sha256": "9b13901e6cdb1dd613b5bb5e6577b9b5371828881bc6efac211f414aedb1449e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_01.wav",
+      "bytes": 62444,
+      "sha256": "fa9b92f292d89cd3dc1dc7153e20f3d3041c3c8a7fd435ada6e9a5752e87011a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_hurt_02.wav",
+      "bytes": 62444,
+      "sha256": "99ecadc4ab313af322d8daf70473fe78a6436dd5e6a60d26dbf437463c3aa2c5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_jump_01.wav",
+      "bytes": 62444,
+      "sha256": "9b79efb303e873d79d30859115475d6d5baf06877fa40a0eaafb10c646a0d703",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_01.wav",
+      "bytes": 62444,
+      "sha256": "11516f77d54a91d7dbaeee501e322c95a8b939281d3510249dc91c6d071ac6aa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_land_heavy_01.wav",
+      "bytes": 62444,
+      "sha256": "79896e3d21650c6b929d9f883f4807362144bd691cefd47750616d9c2ed0b087",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_lowHealth_01.wav",
+      "bytes": 76844,
+      "sha256": "e2bfd4a1e3de3a31563445002eb07522aa1304a9afe023080a7222d0a6596fa7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_shieldBreak_01.wav",
+      "bytes": 62444,
+      "sha256": "ab7b06c1de0df8c54c3ed54b3de19226ff5f6cc6a85a6a4f656789b2c2713469",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_sprint_01.wav",
+      "bytes": 38444,
+      "sha256": "f9e4fefd22641599ed16096cf9489689e817b05a2034d33f43c81e3461d1a4ca",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_01.wav",
+      "bytes": 38444,
+      "sha256": "773cb94eb20147b362d937c85b992aac4534a93b81143505c0fba55156309d68",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_02.wav",
+      "bytes": 38444,
+      "sha256": "f572378ebd8aec7a9b7600bbbcb4d84a60f00c7cb724ebc8db362a3359a0db42",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_03.wav",
+      "bytes": 38444,
+      "sha256": "d8d6a3adea7daceb77ff1ed769595e354d98a571bc84da9602eed9e7f41a0114",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_concrete_01.wav",
+      "bytes": 38444,
+      "sha256": "ed9e3b59439fba43b0adac3d110efde10ad2818a7e21e16d1fc8b63bfe8b9cb0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_metal_01.wav",
+      "bytes": 38444,
+      "sha256": "f80e1598baa5286698720466fdf0a8f06ad0a1138084633dc55a1817520e34ab",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/player_step_rock_01.wav",
+      "bytes": 38444,
+      "sha256": "fee30b45d82f4fbded893bccbca7292da64a3d8931724077397cfa862c466227",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_blackout_01.wav",
+      "bytes": 144044,
+      "sha256": "a875646c9f40ef02096b300ec5b95ffbda29572c9e0c0874d2b4d469fda8e58c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_boss_01.wav",
+      "bytes": 144044,
+      "sha256": "3b952ba65708e3c0506b963947e4587a80fe219fe71b8becc5ed6a890830a2ef",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_confirm_01.wav",
+      "bytes": 33644,
+      "sha256": "9553f987c971ae1da96647b09529fedfebf275a0770425c7ae6468e5344c6710",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_gameOver_01.wav",
+      "bytes": 144044,
+      "sha256": "a5c7ff1c295c9a70bfef838a8ff3eddca24ec79c1be071488ea31f0a19bb763c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_pause_01.wav",
+      "bytes": 33644,
+      "sha256": "1036feec0eb8ef4a77cf270c6009d68749bbccef7cee0f674565034565e7f329",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_restore_01.wav",
+      "bytes": 144044,
+      "sha256": "b9fd31634ef2994c991e347d94789c454864293f37dc546c3bffb83fb040e7fe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_select_01.wav",
+      "bytes": 33644,
+      "sha256": "59000163c9c6c1f2a4abc997cc078bd74465e7407dc73db52317801a7e1f1f5f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_unlock_01.wav",
+      "bytes": 33644,
+      "sha256": "82fc117868eaa4c4e547e2189380e98dcada56ef1429e2e4e1342e47151b6abe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveComplete_01.wav",
+      "bytes": 144044,
+      "sha256": "129517bc6e03e8bef859294fb16729b8d09d585e9af19bca44fa2f554301272b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/ui_waveStart_01.wav",
+      "bytes": 144044,
+      "sha256": "312f6d5bd2b7bde121c517a019881385cb112f9d3bd6d88986ecda692b5e78df",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "af1774f427226205b006c589ef4d0406872cc44f1e54b9c64d9515e7ab11299f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_01.wav",
+      "bytes": 46124,
+      "sha256": "86dc00e075ba462c633432936daf2f4e1f08757e7016155d676e091c9ecd06c1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_02.wav",
+      "bytes": 46124,
+      "sha256": "babef1ec6f429d25817741b751f07674ba17b4f59d6b91c91d67afc46cf75032",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_fire_03.wav",
+      "bytes": 46124,
+      "sha256": "99bb948acc1e0bdf1f4627564e7b470ea9d0acd0d1b73d6169e48552df171d40",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_AR01_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "319b8281e0e34f489cfb2b64e47fe75927dd54916663434ebc958c99364e051a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "2765f7ef25922766c91d9faf690bf2e8f14ae310c5a8a6cc95ebeb8c565230a5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_01.wav",
+      "bytes": 100844,
+      "sha256": "0f609407436c0d93bb35a062afc0cfea9d40b836d290951caf58fd300d8391b8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_02.wav",
+      "bytes": 100844,
+      "sha256": "e76d064775e48e367496f0b02ecbec7637e30ef4402ef7469f8f03c4571a92c1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_fire_03.wav",
+      "bytes": 100844,
+      "sha256": "dd5455ff8fd9ce40104fd37097e44934e5baffa6d99d862feeda9bd5d6c38406",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_pump_01.wav",
+      "bytes": 62444,
+      "sha256": "b55b253fb6e31f16c7d569cb910e3749a507904604a35d8b9c1f0bd5d29f1325",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_BRK12_reload_01.wav",
+      "bytes": 46124,
+      "sha256": "379edf6eaa47b89a12428bc1e3484123e0df14b942f42a2ce3372a226d70f541",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "b3a43a4042693f5fddb1c13066619c3e55eca87af81bd2596f1542b4517c24f8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_01.wav",
+      "bytes": 86444,
+      "sha256": "e8ddda15610a240a0194e90d875ba6fab0b761fec76797f51c5bcc42d8388440",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_02.wav",
+      "bytes": 86444,
+      "sha256": "1fc7cc0d0e645ad4e234e6d9934ea6c8c40bacba3510dda7dcf33191856a205d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_fire_03.wav",
+      "bytes": 86444,
+      "sha256": "6235c5cf82e260d017be32fbfd6fff5fb36ad1b6621cf7a3196163bbe2e6278e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_impact_01.wav",
+      "bytes": 230444,
+      "sha256": "edf070b4a6ca4e3a5ef2a6fbe44ce2801fdbfb8486be400ad17a13da26e320ad",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_GL6_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "e1c8a6bcf15c710339a691e5e17d4a3dc3abaeef0a054c7806c0487c711569b1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "829756f08974c4989d0c244e5cd2e57c81146c2bca1d119770a3b710903a86d5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_01.wav",
+      "bytes": 86444,
+      "sha256": "2402861a690b0672231edba510a59a2e2d9ded83321a6fff7c195302767a2af6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_02.wav",
+      "bytes": 86444,
+      "sha256": "75e93f3f980e3089c408ee4dd089e606c6c8192fc5a65b5d644adbfcfef1d6d2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_fire_03.wav",
+      "bytes": 86444,
+      "sha256": "058af8e270b99c611f3543b0c51baf14a3a965080fbe6e5333b8e9755268bf8e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_impact_01.wav",
+      "bytes": 230444,
+      "sha256": "16dce1b6d3ebb7cfb631d337aaf0448189b901bf0ec5ca2882ccfaacabe09b7d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_HX40_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "0488b0197be937fb2120c4b65ec7c32242ca724f382a00bdcb98fd39103b601c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_charge_01.wav",
+      "bytes": 72044,
+      "sha256": "d35b767e0cad5c6086206ebef1e60a47879eef0e75337189be6757e224d6c68d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "8888dfb867d46d4b967f485202f63cc40246f69f91e8e2023cdec4e4f87f30b9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_01.wav",
+      "bytes": 211244,
+      "sha256": "e3d6d39d88ae60ea4a796c338c6dfcedc859466650d5fbb8263309e2747d3e99",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_fire_02.wav",
+      "bytes": 211244,
+      "sha256": "acd02c9a78512cb4c97d25e8f04088c34fce4783b25806832e52363b44758b6f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_impact_01.wav",
+      "bytes": 307244,
+      "sha256": "8a30dc86c26408fdb1dd5fb17b4f3278382498efae04d92a4343f2ecb7287bdc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_OMEGA6_reload_01.wav",
+      "bytes": 288044,
+      "sha256": "3946eae31297a072dcc2c2823729bdd94c416d15e0af1a42dbe1bee97490b1bc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "2d03e4cd0e7cfd918c02e10d78407b012f1e06e53646e45e5422f184dfc23486",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_01.wav",
+      "bytes": 86444,
+      "sha256": "b2bf3742164998c96580dfec19348ba8e1138cd535aee3aba7f473d974dc9fb5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_02.wav",
+      "bytes": 86444,
+      "sha256": "eb7cd5b727dff06c3b078572e2226f3d97dd11620447214fae31505a2e8754fe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_fire_03.wav",
+      "bytes": 86444,
+      "sha256": "5778a7de435eca75131c3758e7f6225aa9780f7f808d68f75b904df9c8167145",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_PX9_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "9aa57adf248e3e08bed7a4a2756bcaad3d4da60c33a05a2d55416273a2167e1e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "2980840161083493576b3e1bb95e14db0d5549b6c41d7d6d09ed96600aee31b7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_finish_01.wav",
+      "bytes": 62444,
+      "sha256": "e286a49edc6885096f0c5c273190cb0ffe9a2d8f27a0828238c8cb611c35bf88",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_01.wav",
+      "bytes": 62444,
+      "sha256": "01ec30de2c6ec2b0d0fdb6592398aa33cf9abe2e917b906b562fd9fd4c83e4da",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_02.wav",
+      "bytes": 62444,
+      "sha256": "a59f9f0581824f0695ec0cf4a5a859e3e994e6a95e6a9a6b16cf1d22227ed38b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_fire_03.wav",
+      "bytes": 62444,
+      "sha256": "db9fcadbe068930cf1afe2e8477363c459e86d1bda4df7e18cf9d4f1763c34a6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_SP18_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "a755edbfe6e671c3293cdae85e2d7b375236f2a16dc293a25b3fa55a0c19d687",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_empty_01.wav",
+      "bytes": 15404,
+      "sha256": "c23efcebc8125e49023305dbda1dc89761510430a0618f72eda458ab02a21933",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_01.wav",
+      "bytes": 26924,
+      "sha256": "cc0a07f19a743e1aa2a86c9269c88c9f7dc59c31cbf769641c30fc360a58ba7a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_02.wav",
+      "bytes": 26924,
+      "sha256": "ae4999280c52488b272ecd3efb7601c03cd00a92bad82b061553ff52496869a2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_fire_03.wav",
+      "bytes": 26924,
+      "sha256": "653e5fc01cd023923e03b73109d46b6f740239b7990cd618d9362a925c29add2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_VPR7_reload_01.wav",
+      "bytes": 144044,
+      "sha256": "acb83972d6df4ae9c7e04243794ae11c7e7e4e6c668ab9c5b0aa1b0a2617935a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/cinematic-elevenlabs-2026-10-26/weapon_switch_01.wav",
+      "bytes": 62444,
+      "sha256": "8f1f7fb979b681f8abe3c718bb42a0034a14f12eee564ee525b87571d14efc6e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/music/gameplay.mp3",
+      "bytes": 4289352,
+      "sha256": "9c5c4e6a0f8d293c7ac261705cf75f40355ada3fbe7ccf7c0aff27d77089d25c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/music/main_menu.mp3",
+      "bytes": 5762882,
+      "sha256": "2ab4b99c6af1ef127ca77c4ba8e13233bb6c1b1edcfe8d72ace4656902b62b41",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/cover_break_concrete.wav",
+      "bytes": 72044,
+      "sha256": "021e1d2f9b3c5f9f8279178dc258c536cf7f7749a180cfc473603ae4f112ec34",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/cover_break_metal.wav",
+      "bytes": 62444,
+      "sha256": "cc618fdb8c5dd5d754fc31c9898b6782112b8eef0c4a4f371bfbb4ff18d054b2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_BOMBARDIER_attack.wav",
+      "bytes": 45862,
+      "sha256": "597e6928546b350690f7310673cf5d84ba424ac150768bbb74c08d5d34c93e10",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_BOMBARDIER_death.wav",
+      "bytes": 109134,
+      "sha256": "5013b5b3977554962ea053289e353921f237a2f4f2ed52aa760f866d1cc72f8a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_PHANTOM_attack.wav",
+      "bytes": 38224,
+      "sha256": "4ec34a1fd8de2ad90b9316bea856b41310d62faffca2400a704f91024bf62ebc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_PHANTOM_death.wav",
+      "bytes": 92770,
+      "sha256": "6569cce4110ef07d8b0deb76eb33a74067f598289b666f0f11c97e52645ea9a3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_PHANTOM_vocal.wav",
+      "bytes": 60044,
+      "sha256": "d6a96c91c1f639f58f5dae7fe7d899da47d2cde36fc8d9c4388a6c230b477b61",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_RAVAGER_attack.wav",
+      "bytes": 38224,
+      "sha256": "526a1f7c9613795e193119833265ade94c0bdb1e7520a4bd8bfca74b0648df0c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_RAVAGER_death.wav",
+      "bytes": 87316,
+      "sha256": "2be3a924f925bfc739a9617125258c8ac11742eea9eedff9fd22fa0523ede126",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_REAPER_attack.wav",
+      "bytes": 10952,
+      "sha256": "1802df5cb54039c7659aa3322d02f77d6856c54ae19329b446f8729f822fdbe4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_REAPER_death.wav",
+      "bytes": 81862,
+      "sha256": "53153cedc14c926d02e90c4526fdb4d288cce5fdd9bc3f186b6fbac04bc2c25a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_SPITTER_attack.wav",
+      "bytes": 30588,
+      "sha256": "2090f2024360c8e8cd671b6dc653cb9216c8b645572197e82e401e103a25fd13",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_SPITTER_death.wav",
+      "bytes": 76406,
+      "sha256": "e062255b9c4ffc01d4a4b5aae64972ab1b54bda43018d109483d31d853f02419",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/enemy_hit.wav",
+      "bytes": 17498,
+      "sha256": "1637af50069a19b8df6da0f84fdd8782fec3e2b10859c08006903989c764a979",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/explosion_bombardier.wav",
+      "bytes": 120044,
+      "sha256": "57d7ec2558211ed8fd1b90f7c13e3c7c3d96c180aecdecc2fb937c8a3bc10721",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/explosion_environment.wav",
+      "bytes": 153644,
+      "sha256": "8a4f45c68fbe3d2b172dc52d8714cc914ac0f4c24422d628af073a31e094121a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/explosion_grenade.wav",
+      "bytes": 129644,
+      "sha256": "c0f5e1c13664a29e737d74b38ac73da465aa1619ee26872525ea444f839cab64",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/player_armor.wav",
+      "bytes": 19244,
+      "sha256": "6a14d0990a308d8fd4c686078fcf26cf4eff39cd82bc32f117da28de94cbbc17",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/player_hurt.wav",
+      "bytes": 30764,
+      "sha256": "9fd9d2501b5b8fbae8cbafc055ad259225cb201e5c4f885104ddbdb4a6d55737",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/player_shieldBreak.wav",
+      "bytes": 52844,
+      "sha256": "41e5b395f0b96f7b8adaa6be9e6dde182f7c7b7c437d4e1a713e33f64c4eb503",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_AR01_fire.wav",
+      "bytes": 17324,
+      "sha256": "557cb651579b040823e3a3681dc60662c0c5b34fc0a02f3346996f3d96b58b23",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_BRK12_fire.wav",
+      "bytes": 52844,
+      "sha256": "1481a94734909dced7414b681fda9791b1f6e2257e35a4703c96c535f01b3b10",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_GL6_fire.wav",
+      "bytes": 28844,
+      "sha256": "097b7c949d1829e54d1b6476c96f196e5d09047953e85d8599d5e0d7290a4940",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_GL6_impact.wav",
+      "bytes": 115244,
+      "sha256": "da85b2d9a2f7db6a3171de1a35323fa55c02fee4a2486d6472793945d6d76d51",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_HX40_fire.wav",
+      "bytes": 43244,
+      "sha256": "6f87ed9fc0242dd6cfd73b9989259fca0cdf4cc7d6767640dc91160ba73c1e94",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_HX40_impact.wav",
+      "bytes": 81644,
+      "sha256": "7671dfebd656af5b40d91fb4fdbf54d5c3aa129d8149f04866639b0dd11abc01",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_OMEGA6_charge.wav",
+      "bytes": 72044,
+      "sha256": "d15e5f6e4b3f18ce620fb3df369ef4db26ddf8784db790cbbe93ec020073eb3d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_OMEGA6_fire.wav",
+      "bytes": 81644,
+      "sha256": "200741c341e85617af4eeac79a559e9e9bf84c0daac6379336f5481364aede23",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_OMEGA6_impact.wav",
+      "bytes": 153644,
+      "sha256": "ef121947256dad1ec84df417330bf164ef748879116c2ce28a54984cf8d76d3d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_PX9_fire.wav",
+      "bytes": 38444,
+      "sha256": "28d28e8b0fa308e25507019e39c90545c2a4a09da8e126999d3e6295c7f5789e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_SP18_fire.wav",
+      "bytes": 23084,
+      "sha256": "48ad90d05667a0ad1e81e02657cdb9601a3055811c78437e88878f688bd42349",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/processed-2026-10-26/weapon_VPR7_fire.wav",
+      "bytes": 9644,
+      "sha256": "f6327cf55551017197a704c4a6294f09fecf903437038d134cfe888f7e450e64",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/amb_base_machinery_loop.wav",
+      "bytes": 960044,
+      "sha256": "7423f36995a1387d0987f64164010952c014aee66b763b7ec53815d3b3c91437",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/amb_mars_wind_loop.wav",
+      "bytes": 960044,
+      "sha256": "189ae6d4aa0b844af266238389dd2df00b805cd402ca5769fbd464905a62ca7d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ar01_empty_01.wav",
+      "bytes": 9644,
+      "sha256": "ccc2917c9e32fa3cc1aba18992947912742705e17269c557b1ad48759eab8285",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ar01_fire_01.wav",
+      "bytes": 17324,
+      "sha256": "c2de3e6224864f43bab9482597cf6fe5ead716512c2b8b62e71af2c531b742b9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ar01_fire_02.wav",
+      "bytes": 17324,
+      "sha256": "8ff31c41bedd5adc1e1e3d0964824425295ed56a4515888055e196ea6d083096",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ar01_reload_01.wav",
+      "bytes": 153644,
+      "sha256": "326caad0b39b55c08ff7fffccd103edbcae4cac7db631491e99b23f66a775fa2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/bombardier_death_01.wav",
+      "bytes": 96044,
+      "sha256": "ccb35bf6d4f7e88d7aa29207d50eb4dc78afed4824c513f395e334f89b1efe9c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/bombardier_explosion_01.wav",
+      "bytes": 120044,
+      "sha256": "187012a61e90ad5ab1c2febbe01a45412ef4b29bbca4887c37cfa33a26a4235c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/bombardier_launch_01.wav",
+      "bytes": 40364,
+      "sha256": "893392f8ea2c4a6aa59783ee0326afbc28b887b06fe1c3449d2965fdf6338380",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/brk12_empty_01.wav",
+      "bytes": 9644,
+      "sha256": "878c268b177def8ac7fd26ec953d82736541ec7e4bf4d2768709109c13ec212b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/brk12_fire_01.wav",
+      "bytes": 52844,
+      "sha256": "8cf55568bd26132fab84830a8a2066605a64762f623f2a15c412731d9dc56ca6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/brk12_fire_02.wav",
+      "bytes": 52844,
+      "sha256": "d6e706c08625d09ff5e64d27ae0658398d4ed875ac61f344d281b0e287aa20f7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/brk12_pump_01.wav",
+      "bytes": 30764,
+      "sha256": "09a35e2afcfcc7f4d9814db6e58d0b88f10b379212f53a767ad52d2127e103f2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/brk12_shell_insert_01.wav",
+      "bytes": 38444,
+      "sha256": "9e0c1b71fbe4d4d720f638a52d9970ce81d50c9c2e77608e1ad4dfac715a1fa4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/bullet_hit_metal_01.wav",
+      "bytes": 13484,
+      "sha256": "165a28cc37ae965b9f856ed6ecc6bc3f1823ec19dce5110bebb70c7dd255e2f8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/bullet_hit_rock_01.wav",
+      "bytes": 17324,
+      "sha256": "fcd0fb0e6e229407a1d845263d5ca58a80c0bf76eca507e4b604b1763896bb4f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/concrete_cover_break_01.wav",
+      "bytes": 72044,
+      "sha256": "eb393ffc27868bef4b1b06485562617a8672fa5538e63f3bfc004d9312e6d0ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/cover_destroy_01.wav",
+      "bytes": 67244,
+      "sha256": "75c5bf42984f03480c52f74055b6a94be356851dac28e04231e823c913c72f02",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/enemy_hit_01.wav",
+      "bytes": 15404,
+      "sha256": "7eef1c9e920930ccdce7653b9adab42ede0b2f2d51d3dfd027e9b91434d0ca02",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/environment_fuel_explosion_01.wav",
+      "bytes": 153644,
+      "sha256": "dc913a04b90baa4c9f9938ed9adfb336364919c91d1abbb2e616da75a220b7e7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/gl6_detonate_01.wav",
+      "bytes": 115244,
+      "sha256": "7d55fc9befd3adc59de79d86837ba1fd289626c475949537c06f22ec0c7120e9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/gl6_empty_01.wav",
+      "bytes": 11564,
+      "sha256": "3f5cbfd09ca051ad17ec9992233c4598c289795e38c553a2dbacedc19d08ac68",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/gl6_fire_01.wav",
+      "bytes": 28844,
+      "sha256": "50b19fc1df6f9b1fce574403aa10ad16abfa6895c532d6817f62f81846976eb1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/gl6_reload_01.wav",
+      "bytes": 249644,
+      "sha256": "f06942a4bc344c00dd012eeefbde2afb6b6e8f28c3c98ad41e471e726a8993b9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/grenade_bounce_01.wav",
+      "bytes": 9644,
+      "sha256": "2fab8803b72b7215aaff20fbeab470240fd30f8513c3244f19e5a771930d3fb9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/grenade_explosion_01.wav",
+      "bytes": 129644,
+      "sha256": "555182a98e0b98a98b05768d0de91a27e56101c1fd9a510e6aef0a5a4d0ae6b7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/grenade_throw_01.wav",
+      "bytes": 30764,
+      "sha256": "c648f55b83c633df288560099db0132d7490f1f3230640a3a16386d2787fdbb8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/hx40_empty_01.wav",
+      "bytes": 11564,
+      "sha256": "4869dac69f0cc64e7feb00f9de92eafa58137608df7d53d260276a76b94e632d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/hx40_fire_01.wav",
+      "bytes": 43244,
+      "sha256": "8427e1ab7e2cc535fb629cae3b94ec477bc5a302793ddf2fbbfa523272d7a022",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/hx40_impact_01.wav",
+      "bytes": 81644,
+      "sha256": "0b0e26550a1efa9244fa801f4f25cecc5f80549e18ffb4ee3d50fad4db753fe8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/hx40_reload_01.wav",
+      "bytes": 240044,
+      "sha256": "6bf90c9bc006fd48070da645649397f7be9efc5d316c5670666bfc5a8f576b1d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/metal_cover_break_01.wav",
+      "bytes": 62444,
+      "sha256": "aef7cbe5ffcd4ddaa2af280863fca30f5ac34b5751ca75c874714d0396835be0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/omega6_charge_01.wav",
+      "bytes": 72044,
+      "sha256": "fdac1206cc47eff33893a0b180217e30bd6f5c6b1d90da66fba5ef82f3691c73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/omega6_empty_01.wav",
+      "bytes": 13484,
+      "sha256": "570df44b4d8d26f5897fe62ecb1d5ed9dc9707ace1b7275a311d2918073fccb9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/omega6_fire_01.wav",
+      "bytes": 81644,
+      "sha256": "1f4b3a6ae2733be971e5389db980a9f4e0ddb2e3a1724e63e1fc470d8e8a2910",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/omega6_impact_01.wav",
+      "bytes": 153644,
+      "sha256": "2889df381698db7f6d262f600c90d28004ed995d7c2c9b53df96a7a6c11870e0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/omega6_reload_01.wav",
+      "bytes": 288044,
+      "sha256": "0734d3e84f39b3d171524cf62845d3d9898d5b772197c7b43f1fc8620f61eed9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/phantom_attack_01.wav",
+      "bytes": 33644,
+      "sha256": "e1b8f909822c631195c500e610e3f1abb77a4fd434a846e8baa3cc0e24d75126",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/phantom_death_01.wav",
+      "bytes": 81644,
+      "sha256": "d4fcf6d3883b86ba2da871a04813761b84c6ce0501757e82d709dd716db7598e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/phantom_phase_01.wav",
+      "bytes": 52844,
+      "sha256": "728593879e6fa7f804f2f6bebc24f9989dec635922b499c16252a26bf3d09dee",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/pickup_ammo_01.wav",
+      "bytes": 21164,
+      "sha256": "001b062111852b429e20c9eb7af2960634b685f550bbbc6891bb2ff3ac0e4837",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/pickup_armor_01.wav",
+      "bytes": 26924,
+      "sha256": "259645d1dded6d2ab94a7aab5927791b3ae99e0f945cb691b21d2b23384e21e3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/pickup_grenade_01.wav",
+      "bytes": 23084,
+      "sha256": "cd73d926163a839105fda1cc3dfdee6cf9e25c62b2886fd96caf3505da405ecd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/pickup_health_01.wav",
+      "bytes": 30764,
+      "sha256": "594edbc4934578cf859a99735b9d5476697807f8d35a028f4200b1cac06ffcfd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_death_01.wav",
+      "bytes": 124844,
+      "sha256": "69390b3cc70f765c3519285ca3d21a042d7879b40d846dc849e1712fba2d6d1a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_dodge_01.wav",
+      "bytes": 48044,
+      "sha256": "35513712932816213c7b3b774992b5b31a5f7f47f705b6a9fe8725f365ac3285",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_concrete_01.wav",
+      "bytes": 15404,
+      "sha256": "a1520e6b322f6c54249058a865d1053198b553f0e1383ac208e32887cbcf2f3b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_mars_01.wav",
+      "bytes": 15404,
+      "sha256": "8eaa157e08418fff61a04d160d10404810c2f87847f479575fcb7ac89e4af05c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_mars_02.wav",
+      "bytes": 15404,
+      "sha256": "0c6a0108b5b970a0f2b9fd3cbd3872a058b0f606377b5cf7226c0ed9bd508a49",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_metal_01.wav",
+      "bytes": 19244,
+      "sha256": "5f3ee9965cf6682dad8490339175d1a36c26b5b25487321e703c512783333fee",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_metal_02.wav",
+      "bytes": 19244,
+      "sha256": "3b29f1e3ab62674a4bb8d33cbe9499e8e3155438c8c27024a9d731cdf679166e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_footstep_rock_01.wav",
+      "bytes": 17324,
+      "sha256": "d4b7fc9ad70d5bfbf23cf7f8f3d1b671d5beb0b40162968b2f79bc46e3fff59f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_hurt_armor_01.wav",
+      "bytes": 19244,
+      "sha256": "86e3b4da820b0f5b6b96258b116596b823a7df2401da6c37ff9ea7928093784c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_hurt_flesh_01.wav",
+      "bytes": 30764,
+      "sha256": "88ae706cf0b356c8ba441ce07fb436359db74bd2844c13483b4c18b32e6b7b5a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_jump_takeoff_01.wav",
+      "bytes": 23084,
+      "sha256": "2b0a5512b09aa1a255583d959d7956375c81cdc733d6fee1ca283a789693ca99",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_landing_heavy_01.wav",
+      "bytes": 40364,
+      "sha256": "9fae832b2759c7d665ebe72b18f2511095f4943fceacc163f63b2eccd6728b3f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_landing_light_01.wav",
+      "bytes": 23084,
+      "sha256": "96f0e6e198955cc194363815bf745cfb2cae8c9fd7e1ba657ba25215335ffc16",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_low_health_01.wav",
+      "bytes": 86444,
+      "sha256": "3d7c84cec61777a321a2d017b5d36b86843304f09022c7abf83095f1f175f96e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_shield_break_01.wav",
+      "bytes": 52844,
+      "sha256": "893ff2d9cce77ec67de1b261f3c4eba1b3a0d18d555661325b3c1f4b23e90caa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/player_sprint_step_01.wav",
+      "bytes": 15404,
+      "sha256": "7ff53bf98d90e379ffcd4ec355f8947b424001dab0abdfe3a2610e52982e9903",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/px9_empty_01.wav",
+      "bytes": 11564,
+      "sha256": "9617574135eb297dc3f7b177d16ee663f6a5eb74a911f0673122d098dc301ea2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/px9_fire_01.wav",
+      "bytes": 38444,
+      "sha256": "76e5ba8930611e85c0c29fe3556072680b7c601bbb65006f05a07d7197a5fcdc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/px9_reload_01.wav",
+      "bytes": 192044,
+      "sha256": "2a3d2aca3b14c1ddc5c9ee3a5cf768b4e978cceac1665dfc7584d7ce0361933b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ravager_attack_01.wav",
+      "bytes": 33644,
+      "sha256": "0eeb2a4508a0873329b90b6c0662c8259b5429ea53e7de27a6dc748ee915617e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ravager_death_01.wav",
+      "bytes": 76844,
+      "sha256": "50c84f8e57247bb67ab6901764fce0fbeb58b3ee13428cfb6f77c10b9739d2e2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/reaper_death_01.wav",
+      "bytes": 72044,
+      "sha256": "64307c05700034576fc9e2d1497051664274cfbe0a73807df771d28b1a09eb84",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/reaper_fire_01.wav",
+      "bytes": 9644,
+      "sha256": "498ff7396d21c1b2ed38808aa27bba1f2c2e80e06f5e37b74eaf348e6464734a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/sp18_empty_01.wav",
+      "bytes": 9644,
+      "sha256": "2f4cbcecde6a3a2f6c472a8d9c86353248361307a6849661390465eb136964e6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/sp18_fire_02.wav",
+      "bytes": 23084,
+      "sha256": "246169d661aeb1446d2c9293a08c4d76a5d3bc87fc174a7bb9c086aed2e3d979",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/sp18_reload_01.wav",
+      "bytes": 105644,
+      "sha256": "671bcc890ff59a9752414dd27da39e170edd41f664ff9225cb338bd639930ba7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/sp18_slide_01.wav",
+      "bytes": 24044,
+      "sha256": "3825653d68c61cc5c3868899aa2049b8540d733f2f0f5069887387276692b3be",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/spitter_death_01.wav",
+      "bytes": 67244,
+      "sha256": "a4d25a79984fa075a8307ceb1fad929ffa0da2c72886414ef1f4d5ea82d1c6ce",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/spitter_fire_01.wav",
+      "bytes": 26924,
+      "sha256": "2b2e45bd4b887543c9fbec487f6ccc0af6a097c80da12a535e41fce0c465283f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ui_select_01.wav",
+      "bytes": 7724,
+      "sha256": "b70082107fd200e1d46d5c435402f5259f6174010e1bf6613a008c822ed9a3b2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ui_upgrade_confirm_01.wav",
+      "bytes": 33644,
+      "sha256": "2f97f298acb63437ccf59d02606ee130842fbb34f147b33b80bb88998775ef21",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ui_wave_complete_01.wav",
+      "bytes": 105644,
+      "sha256": "fa871dad2009f6caeda3333522e146469f80969dcf868f163d7c266b936eee5e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ui_wave_start_01.wav",
+      "bytes": 76844,
+      "sha256": "1869f151ae9eaeeae9e202ea907a1488577dbeed85b77d15fd48aaf50920d79b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/ui_weapon_unlock_01.wav",
+      "bytes": 57644,
+      "sha256": "2f7f4b742464a2b61d016347615a764e1abc0294fca74d5d4ee707cc04cda295",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/vpr7_empty_01.wav",
+      "bytes": 9644,
+      "sha256": "9ca3692ca4866e7112ebc977f9288af840ae5431ede99a82982eef78994c8a1b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/vpr7_fire_01.wav",
+      "bytes": 9644,
+      "sha256": "3395e39e595039e872e9b7cd7ac14eb78ebf80734510f9f50eaa7ecdfa7a23a8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/vpr7_fire_02.wav",
+      "bytes": 9644,
+      "sha256": "abbf5ef69eb37071d47a799142b8d7972a6f6bc2fedf47b9ea5f53a37fcef968",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/vpr7_reload_01.wav",
+      "bytes": 124844,
+      "sha256": "564aec4b98dca26c7ca325e41bcedd20b7e8ad03ddaaa9911d2b8e242e1e1d7d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/sfx/weapon_switch_01.wav",
+      "bytes": 19244,
+      "sha256": "b1964712d6fe49ffd5ef470ae184aaf7cae518ba48078c259388f879fd089cb8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/acid_impact.wav",
+      "bytes": 62444,
+      "sha256": "177da786c2f4cd3f9e43dec9382377db8a09caaee3c85a5a52a731e03553549f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/acid_puddle.wav",
+      "bytes": 384044,
+      "sha256": "c923210dd224548a7ebb7d84bfc402fa7cba0d5a81496ddf3e92a3cff815fcf4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ambience_machinery.wav",
+      "bytes": 384044,
+      "sha256": "9aa614bc74d06cca33a61034c0f963f7f0166a82ae21d68f52a21a12dd4a9d5d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ambience_mars.wav",
+      "bytes": 384044,
+      "sha256": "e25af907e2794341e740e1024b97c9add5dd5e2465dfb0b5ab8b0758758ca133",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_break_concrete.wav",
+      "bytes": 211244,
+      "sha256": "03a09b70a2f40efa5b7e416e94516a17efbe9811cba7c0078a3270c51896adc1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_break_metal.wav",
+      "bytes": 211244,
+      "sha256": "7a500fd7ee534c4ff3de09ac96438c8ade2379435f22a132aafc7a5875f075c2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_concrete.wav",
+      "bytes": 62444,
+      "sha256": "859524dcdf3f92c53d27c679ef7c972e9fd3df981361aed41756b77dda150103",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_destroy.wav",
+      "bytes": 211244,
+      "sha256": "73fff525aaa4a80291a44d1ebf37ec2e72fd046953e734b4c634226854e60302",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_hit.wav",
+      "bytes": 62444,
+      "sha256": "a9f7bf354e55ab18df0cc99880f81a353b8dacbd699de86a4c426bf9b7662da0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/cover_rock.wav",
+      "bytes": 62444,
+      "sha256": "28bf14ecfae31345b1c8b5f739de7739209d0e15589479a183da8d417bad938c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/debris_fall.wav",
+      "bytes": 62444,
+      "sha256": "986d6a9acb83a41ccd79647e3a15ae637fbf56b3b1bc90847d23cb474c364643",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_attack.wav",
+      "bytes": 86444,
+      "sha256": "811a5bd8dc43155e28ec6d2b23fa51655a8358e06cc5da54afe6ec098c821f8b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_breath.wav",
+      "bytes": 172844,
+      "sha256": "b1b0736eccbbd76ce96d33a47b6cb53cf26fc00d6fd61488a43da63fccc52284",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_death.wav",
+      "bytes": 172844,
+      "sha256": "b5d680147cf93b3ece1e15d8b4f0d1673c3c5505ec5b998eaa3df2d2969531a2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_hurt.wav",
+      "bytes": 86444,
+      "sha256": "0f09b23326ad600230596342bdef9cdc26c89444d79af581e857572cc87a1586",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_move.wav",
+      "bytes": 38444,
+      "sha256": "468a6d997cfbf9c630cdcbf098d082fcd1b3fe6f180d798b5e091d3c20c64d64",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_prepare.wav",
+      "bytes": 86444,
+      "sha256": "da573e05eda41bbfcab77656980a8d516e16b772d589e1b0307ba206dc6fd818",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_BOMBARDIER_spawn.wav",
+      "bytes": 86444,
+      "sha256": "a41e22e8ee8763aae179385c0b9afe7b85906e6ba3473bd138d9636cdc232b8f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_breath.wav",
+      "bytes": 144044,
+      "sha256": "e7e54f47fb1195501071324ad05cc64c038b429075523f164e14125ff8a57b54",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_cannon.wav",
+      "bytes": 62444,
+      "sha256": "1d750602e3d1341356cb0230cae1d8fbf41d086913a30f1163139f5b475e3e50",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_charge.wav",
+      "bytes": 115244,
+      "sha256": "40ab6e10fd0b2c268991c1a9002182777b28dfcc166dfddf32e445b6065d1994",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_chitin.wav",
+      "bytes": 144044,
+      "sha256": "70310a434a79df0205046eb104a38b8ea7311f0e44b81de3e497b278739b66b2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_death.wav",
+      "bytes": 432044,
+      "sha256": "ef638955f4773af13f8eccd9f6e95bc0d9b8ed92c2c6534908074f8582ee8db1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_emerge.wav",
+      "bytes": 432044,
+      "sha256": "dc29691f0e8adc2d47248061801c68500861540fd32651f4c5072b16151c08ff",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_launch.wav",
+      "bytes": 62444,
+      "sha256": "dcfdf08125bf3d1c9476e066d7c0fd3c63ad66530a385aadbfbb473d422f3eb9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_melee.wav",
+      "bytes": 144044,
+      "sha256": "d3053b4b93e8c09b6e639eb00a28768c5131065b4bc5c15e6556966ce47669c7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_pain.wav",
+      "bytes": 144044,
+      "sha256": "cea449605a71868245604949fb293d433280a8cb18a733f3bc724ecbf75dcbb3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_roar.wav",
+      "bytes": 432044,
+      "sha256": "9e3d1f476935afb41167402e19b5070651e523980fe254e1dce393d49b5e80f6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_rupture.wav",
+      "bytes": 432044,
+      "sha256": "8a27a4b228ec479e356100330e234025707ef8aa96856fc8d2c4d67369714ba9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_spawn.wav",
+      "bytes": 144044,
+      "sha256": "071f8ada6c963885fa59da5dcee9b466e98c5385bb078c483e3b5a17e45282d2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_step.wav",
+      "bytes": 144044,
+      "sha256": "aa88b07fa2a4f89fc9dc37765f247c33ad58d51c083823962b7716d4fbc4dc07",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_HIVE_stomp.wav",
+      "bytes": 144044,
+      "sha256": "53cb3ee3d36bff8f7f89d03e631e667a94dc6d91f42876153a73ec404e78a46d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_attack.wav",
+      "bytes": 86444,
+      "sha256": "f8b930dca5739028c2296ba7b4c7d274f9c954cef51cb846cf05f7625ec7f54d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_breath.wav",
+      "bytes": 172844,
+      "sha256": "7bcc1b3cf4741febc8dd919ce2719b3a84539115e9b798061e43375540c8dd5a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_death.wav",
+      "bytes": 172844,
+      "sha256": "1eca8f1cf10c4cd7c502557277f17dbac176df3c681ab93295ef8d5e083f4a93",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_hurt.wav",
+      "bytes": 86444,
+      "sha256": "2975ac081db3b54a1c9b89af239ec3cecab75269326df82225abb8ec29d49c77",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_move.wav",
+      "bytes": 38444,
+      "sha256": "d97e674fbb9e52d470e215e4038d11a1e5a066d69081db3958e20c1b2bca932a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_phaseMove.wav",
+      "bytes": 86444,
+      "sha256": "afdc3d16885946a2662154cf2ef8f7bd1d57dd4706fb0cb836b28aa01471feb5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_prepare.wav",
+      "bytes": 86444,
+      "sha256": "5f78f24b6f90221da846c9b65da02cfb6467e3cba521c298fdd3fe1f6ea7f9c7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_reform.wav",
+      "bytes": 86444,
+      "sha256": "612254875e7f4aaf1fc2f8b74437c34a92b4cffd1668ec83d70cf7ca344d7ff5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_spawn.wav",
+      "bytes": 86444,
+      "sha256": "71033fd45088d143ab27ffecbc04f9e5b766a4cffc55150ceb750eb70df30682",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_PHANTOM_vocal.wav",
+      "bytes": 172844,
+      "sha256": "9376ac372e1c9cc385700fbec0dbcfe185097d5dc458a3aacd5d45383048829e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_attack.wav",
+      "bytes": 86444,
+      "sha256": "206f07d66354f192c35a2842bf486093ebcd36dd864db05b5f88728ace0449cf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_breath.wav",
+      "bytes": 172844,
+      "sha256": "dd40937bd748cacfbe2cd67b5575e435470b293e95959cc9227bee2b59177196",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_death.wav",
+      "bytes": 172844,
+      "sha256": "463ac18ebf09ab75fc83e05a2f14a4a8afc333eaffe30c2a487da583a79fe6c9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_hurt.wav",
+      "bytes": 86444,
+      "sha256": "a5013db13451766f5ea32575e822751bdd122cfb47521d3ff09fe8cddee33c2c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_leap.wav",
+      "bytes": 86444,
+      "sha256": "4cdd0b207b79450400be849eb5ad19e8b824090f1fe157080441bdd25d6dc726",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_move.wav",
+      "bytes": 38444,
+      "sha256": "74511e806cd938218952c69fc850bf8a334a4b3ceec134465b41bb0403645758",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_prepare.wav",
+      "bytes": 86444,
+      "sha256": "8742bcb965bdf25f998b6cf6cde74c9edfe80165b1e524cd996b01fb24b17ae1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_RAVAGER_spawn.wav",
+      "bytes": 86444,
+      "sha256": "730ca00995249258cf03f88004b683d768b993cf2c41b12b7aad960bc0b9ea83",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_attack.wav",
+      "bytes": 86444,
+      "sha256": "16e3780bdbd6fb9f3ac17f923f7b280ad697121a2f8976c597423648a592e572",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_breath.wav",
+      "bytes": 172844,
+      "sha256": "140fc1981592633d7d53e03d2f374d043395b689ebf439c4aa2df26aa500608a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_death.wav",
+      "bytes": 172844,
+      "sha256": "49d860b72bd0a411963aff40a40b579b7c9a1ab5e4513b2244bb401b7a2ba8ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_hurt.wav",
+      "bytes": 86444,
+      "sha256": "7505ec5bcaa8baae36706b46e144aca780ba29ddc892d4a4f5b6b9932830fa0e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_move.wav",
+      "bytes": 38444,
+      "sha256": "993069b7ecf90e39898e709cc828ec932c2067d25888693ae6bcb882fcf86a08",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_prepare.wav",
+      "bytes": 86444,
+      "sha256": "e4d7ad9911c832a4b2d70181afcb3aa2a143f05727648ba3d02338bc655ea89b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_REAPER_spawn.wav",
+      "bytes": 86444,
+      "sha256": "afba60cab792e051dda9e8ce778104d135a13fe78a22af70127f70dc1f55316b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_attack.wav",
+      "bytes": 86444,
+      "sha256": "191d9ba83f9cba843fe33074a4098ecfcb3e00e448f8a6c7aa278ab8be7e9010",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_breath.wav",
+      "bytes": 172844,
+      "sha256": "ce840fa84b9c975b0c6124a56881af9dd5fe00cc8dd3d9eda70604fb9a3971e5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_death.wav",
+      "bytes": 172844,
+      "sha256": "eef5ed4f34ec26ac15fb424d07d5cf201dc75ada4b64b0b3da2455a850acc42d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_hurt.wav",
+      "bytes": 86444,
+      "sha256": "09dc5f99c985f0696b6e5ee6fe4a7337d91b91d2555dffce8a0e4025fe2411c8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_move.wav",
+      "bytes": 38444,
+      "sha256": "b93d220ba3d4ee2db6706692fb568a45016833ed41aee46334bb9b21dedbe37c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_prepare.wav",
+      "bytes": 86444,
+      "sha256": "0fb5d329e994d7507ae1321498150fd52d248e73539bdcdf12754680c070bccd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_SPITTER_spawn.wav",
+      "bytes": 86444,
+      "sha256": "3750f2b0210c98ab6be987706381d1fd5135abbad10422bea8fd6e3fe9ad66a2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/enemy_hit.wav",
+      "bytes": 86444,
+      "sha256": "e650278373b278677efd1d51d937a0e2f83422778330adebf6fe172a5412e115",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/explosion_bombardier.wav",
+      "bytes": 230444,
+      "sha256": "7f3953c82f294f55553222e7e51144d4a214c3df9db5cde541136fc5bf4fa01b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/explosion_environment.wav",
+      "bytes": 230444,
+      "sha256": "1b420ad5c9d272cfcd9f04ec3a44c794b22162b6577f007609defc10bd848c31",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/explosion_far.wav",
+      "bytes": 230444,
+      "sha256": "37f253e211c53a1fb2a80aab00a4e32f1701648996137133c36b9b18fcd3b01f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/explosion_grenade.wav",
+      "bytes": 230444,
+      "sha256": "e3aeeb7b426754c3e29d7a16fe8317c7c4e832715c6585dc3d936fd08288b388",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/fire_burn.wav",
+      "bytes": 384044,
+      "sha256": "adbb44da2c46a580fd8cb50763141514d8c18e50ea5ca7ccaa38f2be011015d9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/fire_ignite.wav",
+      "bytes": 62444,
+      "sha256": "d4e47534fba2bd188b488bcc75905e7f6de1f5a2bac9b28ab459c516e8188098",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/generator_destroy.wav",
+      "bytes": 211244,
+      "sha256": "54f231ef792b9be6f5beb70ce6a8291ea234fc7885cfd08cc5d464b58ea284cd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/grenade_bounce.wav",
+      "bytes": 38444,
+      "sha256": "5c61f4bf6d943ee4b554e46c9c8d7a33e93ed89f68282c9b87f188ed0e1cbbd6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/pickup_ammo.wav",
+      "bytes": 33644,
+      "sha256": "744ba8e86216654b9c5573c452d14ac6a58161f6e933f99e92c0e979af4c7ebf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/pickup_armor.wav",
+      "bytes": 33644,
+      "sha256": "be484a52e1c8aca0a0c4f4079481eda27527014db10714416a2b5d51d62dd142",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/pickup_grenade.wav",
+      "bytes": 33644,
+      "sha256": "6aa2579f38e769fd3b5953fe10d4a056869dc3b5093e1e30c69ace3061acedcc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/pickup_health.wav",
+      "bytes": 33644,
+      "sha256": "7ecb6db79cea512321650d2b017164b0b42027b708fe118bf289ad0f4f70dc57",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_armor.wav",
+      "bytes": 62444,
+      "sha256": "0944456d714310373b508831fc1aecdf0801ba3d21e88ca5addcb4559c6b0c9a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_death.wav",
+      "bytes": 144044,
+      "sha256": "233da97d388f2b9cc7544f3b2a100c8397219bcb65010cb0db2605c1ab73ecb6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_dodge.wav",
+      "bytes": 62444,
+      "sha256": "c19da7519e2940ae39101b7e167c5199baac4b77ab468dd082c4fdf4e2763d77",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_grenade.wav",
+      "bytes": 62444,
+      "sha256": "c89564f3892ba0aac428d14d1b789ea6d549b010a6b55e01ae4c0910a4e5a28e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_hurt.wav",
+      "bytes": 62444,
+      "sha256": "d7a7f4fb9edf3a0baf2a135ac32aa661ac850b8c5029030faf6d04d69d839201",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_jump.wav",
+      "bytes": 62444,
+      "sha256": "5ca4cfd3893e524a01a4bea541e8f5c222f3244023422cee2683b8a808163c73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_land.wav",
+      "bytes": 62444,
+      "sha256": "419ab0600807fc831b7b2f4eb63ed327f6f206e8ad0c57d935c763eb1c81a523",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_land_heavy.wav",
+      "bytes": 62444,
+      "sha256": "cc64c530c1a8653273829e7ae5d64283c353f5f017db991370b30bf86175d381",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_lowHealth.wav",
+      "bytes": 76844,
+      "sha256": "9c483f520c6da79f06dddfd8b9cedea3131c338ce8dbf1b26d44fa2cd7db37a5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_shieldBreak.wav",
+      "bytes": 62444,
+      "sha256": "eadfe55b1d5edc8478a663ae56faeae2d4039810fa1d0c99f84fb2ce79b8d10f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_sprint.wav",
+      "bytes": 38444,
+      "sha256": "d327badc700ceabbcb887b01a0c7c51fabcec078df1c5275a09cd12da2b9614d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_step.wav",
+      "bytes": 38444,
+      "sha256": "7b5f45f9d9746d084e6e90c7dd11611bbfe9c20256dabbf6ec0e6d17058522f1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_step_concrete.wav",
+      "bytes": 38444,
+      "sha256": "df005fe25141ae3a6f3e57a1770a8f20d3b240172d180c5aeb06c7fc09b1e633",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_step_metal.wav",
+      "bytes": 38444,
+      "sha256": "7621df36cabd3aab7594f766d1aefd1c9b66ef71c13d0efb7fdb92f5f11108ce",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/player_step_rock.wav",
+      "bytes": 38444,
+      "sha256": "a22d32ae0ecd94da9e939eab4cc313a5c6a3561648411485703f197736a49a2a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_blackout.wav",
+      "bytes": 144044,
+      "sha256": "33334f23c64d3f07c0afa8353cefae9ca62fb04de4f1a4e00b2bd30d498361a7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_boss.wav",
+      "bytes": 144044,
+      "sha256": "0f1315d677ea0adef94497f66f5caf40df71b529053c358f2806f24a4c821eb8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_confirm.wav",
+      "bytes": 33644,
+      "sha256": "0ae5b6dac20b47aed812e28843d5a4c9c703f40e8ff1d98d603b92208ce29bc0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_gameOver.wav",
+      "bytes": 144044,
+      "sha256": "ebc144076c467b7e9fe0acc35aae92378357f02cb5b50f09f33201391887c374",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_pause.wav",
+      "bytes": 33644,
+      "sha256": "2ed2295ddf917dfc8f326c0a0ea7767871bf37f197adb685659a2895de37c49a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_restore.wav",
+      "bytes": 144044,
+      "sha256": "aab2be1264a58fdd12bc083eff44e9fbb95b241d3e47a9eb585c79e524aab66d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_select.wav",
+      "bytes": 33644,
+      "sha256": "21ecba527d7d0a7f8296b72384b1ce2864d5fa9811c5abbf49174a33889d11bd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_unlock.wav",
+      "bytes": 33644,
+      "sha256": "4faea5e9dbb1808742768d57577a68894eece3e5bd92ca83cf3166517c8775db",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_waveComplete.wav",
+      "bytes": 144044,
+      "sha256": "5e5a09bfd89c91889e4d5f9ebf7f1e547b9d228c750c69484e7e6e063e8b124d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/ui_waveStart.wav",
+      "bytes": 144044,
+      "sha256": "90d87ffa121b1958abe6341a161f7edd545492d6f5ea3d96686b34bafc6c44b8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_AR01_empty.wav",
+      "bytes": 15404,
+      "sha256": "51374438098d70c4b434298303019ef0b453797dc5aec7c5173d626b13e5c416",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_AR01_fire.wav",
+      "bytes": 46124,
+      "sha256": "40717e200bfec321558895beb4ba0740113967353ee8bf0307f213f63b7d66ae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_AR01_reload.wav",
+      "bytes": 144044,
+      "sha256": "5450f87e894ebe59eb0cb3d26e9dfd0717f3785d8b7b477cc1f7266e4f58fcf5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_BRK12_empty.wav",
+      "bytes": 15404,
+      "sha256": "1b35bb07d88cf79f8119bff3adb2ce548a620e6370e488ac26e5c963835ddf73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_BRK12_fire.wav",
+      "bytes": 100844,
+      "sha256": "a84039852374cb48f7bce5a196ca880666043c83c5390dcf8ebf9e0a1eba9110",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_BRK12_pump.wav",
+      "bytes": 62444,
+      "sha256": "c0285af80d7abcddf679a0a12807adff835f01a97d481c1adec93b5415374697",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_BRK12_reload.wav",
+      "bytes": 46124,
+      "sha256": "e9f0497c3477800e778f8c8fdd482ad89f5ee9f10eb4809a180b44dfcd4b8aec",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_GL6_empty.wav",
+      "bytes": 15404,
+      "sha256": "bc14801d5feafcb07f10e1b4af7ddffb5e7df9e0359d82460d68943707ddfa12",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_GL6_fire.wav",
+      "bytes": 86444,
+      "sha256": "98c0a42616a8bf1cf9914cc0689a63809980084c9460b97da36016ba55c4cec9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_GL6_impact.wav",
+      "bytes": 230444,
+      "sha256": "6d427691267acafa1d304129a552d1221d2f500fda4700584d73196c761a0d3b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_GL6_reload.wav",
+      "bytes": 144044,
+      "sha256": "47c070aa323b834207c2fae1e4b2df5003de910ede0b3de73a3363957e2f06f8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_HX40_empty.wav",
+      "bytes": 15404,
+      "sha256": "83c370ebb9fadacbc9e9d992362d10a49434372ce79b09afd4b10b79b1f63c3e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_HX40_fire.wav",
+      "bytes": 86444,
+      "sha256": "c43fb9b60380fd1a0363cd4ca233328b7562838a333d498f110744533a074b2d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_HX40_impact.wav",
+      "bytes": 230444,
+      "sha256": "6338a2599e62c7131c8d7c827731be026a1cb54e244a5325e75eb8443f4d06e3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_HX40_reload.wav",
+      "bytes": 144044,
+      "sha256": "f114ba2354d1b124bd0bc254320070877baecc199c098ea4f6af9e6ac62c3aaa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_OMEGA6_charge.wav",
+      "bytes": 72044,
+      "sha256": "cb3de9d850f7fa95c6c2a8c1a4cf0d6fe86e9d8830c3369b8707c702785976da",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_OMEGA6_empty.wav",
+      "bytes": 15404,
+      "sha256": "d0cf48afb3428a36c47139140a036c34728f452b38731da2630b7864bd186562",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_OMEGA6_fire.wav",
+      "bytes": 211244,
+      "sha256": "3185c78d246075c0abcab3c0b7ce951cb20d95e8d96e9dc8a231133752b82ca4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_OMEGA6_impact.wav",
+      "bytes": 307244,
+      "sha256": "7198bb20e6d5670e5c1450a5b2bfc83647daf483a46582eaec9dff5574a5414f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_OMEGA6_reload.wav",
+      "bytes": 288044,
+      "sha256": "06cd5eacd9ff92a4b476d8da1ed1b97f83533c27c9e665e74646e751a4f54a73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_PX9_empty.wav",
+      "bytes": 15404,
+      "sha256": "b9f9504756d9be84528c4a9cd43bbe644e27f1cefe09e963ae68f95f9cb1f2e4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_PX9_fire.wav",
+      "bytes": 86444,
+      "sha256": "a51628d8bf61fe264f2522e7e0cccac9d5e3047b2943cb09adb9cad911deb11d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_PX9_reload.wav",
+      "bytes": 144044,
+      "sha256": "5e533135a0b4a8afdb1e59e979b95feaa48df40d7c1a915f0c848adfc58ca36c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_SP18_empty.wav",
+      "bytes": 15404,
+      "sha256": "f9f2e1b001377c6fa41436caba8a8dee9feed1803ef43d792f8c92e3df21f838",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_SP18_finish.wav",
+      "bytes": 62444,
+      "sha256": "9e7c691ce8a1f82e15c859b62dff2a4576da8f186a2839c810a62a9f526ee1dc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_SP18_fire.wav",
+      "bytes": 62444,
+      "sha256": "b4935136be7e09ca67bea222dea526d6bbb390ae4f06d4ca59edc1c8bb5bc865",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_SP18_reload.wav",
+      "bytes": 144044,
+      "sha256": "bf368cd12fa5f8f198f1c901dc7c8bf39873f4fe0a279c2d7d948de0f307b17a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_VPR7_empty.wav",
+      "bytes": 15404,
+      "sha256": "248308339a1c8fa5af752773fac208a3191d7230a6a87a089f66d441cc722dd2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_VPR7_fire.wav",
+      "bytes": 26924,
+      "sha256": "1627d7f591a647c15e38c638da11ae01fda1f6a02f902e6801d5ea7405d9ae82",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_VPR7_reload.wav",
+      "bytes": 144044,
+      "sha256": "ab292bd85698c86e077d6139417c32d93c4077fb90d6072a2cf18e5da10881ce",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/audio/warfare-2026-10-26/weapon_switch.wav",
+      "bytes": 62444,
+      "sha256": "ac3b3823ccf49d5543a5725ee427a0b69951049edda90058c7bb88a917009aae",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-base.glb",
+      "bytes": 1930368,
+      "sha256": "19ef145ce67341479244bcbea83415aff609cf248008527cbbacf58db2776ea5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-comms.glb",
+      "bytes": 1645724,
+      "sha256": "7840d0568df2b10f9141b3a89fd5a014ffe8a4fa62af7f1b6ded6a58b4ffb3b2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-garage.glb",
+      "bytes": 1029428,
+      "sha256": "48d791629d1fc3cfca0878cb7097fe36697b7cb289762176f0f8327412c8a86b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-guard.glb",
+      "bytes": 1159540,
+      "sha256": "d979041c0f1db348af730ea972a654c3d8208105f75d56db955c947e9d5087af",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-outpost.glb",
+      "bytes": 1349508,
+      "sha256": "4e997f890381a32ab34799121012408523ec9042c133b6d29859039a7c633d00",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bld-reactor.glb",
+      "bytes": 1398912,
+      "sha256": "6e8551d7f2cd48c81dc9693e5257feb6ad250cbd289f21e3329797dd976e7979",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/bosses/hive-tyrant.glb",
+      "bytes": 20010728,
+      "sha256": "3b32ff375a67002b1d869a1c53fd3980d75aa963c2e2f032fb4a299b7a0d79b9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/candidates/marine-retry.glb",
+      "bytes": 7395372,
+      "sha256": "6e545f6fba98717c93445e776472ba0d30052afa2f9349fb916e7a40a1be759b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/chr-marine.glb",
+      "bytes": 17020984,
+      "sha256": "ca4f519efb08e15cf9a9eac633b1637d406e0e898a53c502f6956c412f38a10a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/enm-bombardier.glb",
+      "bytes": 19700504,
+      "sha256": "fafd48b7766081f68b03cd436bfed000a1aa50f89e15db30f7a8017a1918910b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/enm-phantom.glb",
+      "bytes": 17016036,
+      "sha256": "1dfbd8854875f08c13f32effd2b749483f07db6c4e9a2f9a457466de7dfbb290",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/enm-ravager.glb",
+      "bytes": 17974672,
+      "sha256": "63e93a7a7bf6504c8dd38e090d0e48dc3c56e67d281c50b5216aa94372ca6c32",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/enm-reaper.glb",
+      "bytes": 16445884,
+      "sha256": "d4a025d3abd02466d57c230391aeb61e4eca337f0a9d25c8540bd70d22bfeed6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/enm-spitter.glb",
+      "bytes": 19525280,
+      "sha256": "47164be9c5f9ad22f673e29e3f09e648fb820f061ee14d8feb9c9f6bd2567c2a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/remains/bombardire.glb",
+      "bytes": 754204,
+      "sha256": "bc8c879600359eb53ad6f515f36fcd72e9f689d8bd22c2362e8dbf2c6d41b474",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/remains/phantom.glb",
+      "bytes": 692396,
+      "sha256": "9ea6842e064c05a802db28ac9448ea2650bc072244dceffe16280ac644d63515",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/remains/ravager.glb",
+      "bytes": 762620,
+      "sha256": "08fe6fe6d091f7c8cbe9b123c4c0c14037880ff50dad196fa005bbeff7e56128",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/remains/reaper.glb",
+      "bytes": 781920,
+      "sha256": "659e133a84f2ed24606b0ae8dd3d04db30e4da6483059cbcc7c647f74d494daf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/characters/remains/spitter.glb",
+      "bytes": 753668,
+      "sha256": "d7a96812edd8d40f739a2185f74004a736cfdcca2cdc30b0eb15429b5cef66ba",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/chr-marine.glb",
+      "bytes": 932216,
+      "sha256": "07b367fb9ba6823eb8b5f28a50c568804e406484080ccdee1271c7bbde5404a7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-antenna.glb",
+      "bytes": 658912,
+      "sha256": "15537d03b397c55cb81c7a02ea0cfff0dea8b89c444d014fcbeabbe15ed62237",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-beacon.glb",
+      "bytes": 634848,
+      "sha256": "abd40fcca90820c276b237e621fd8a5bb0d53f36635a087348388279200479a8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-cable.glb",
+      "bytes": 638028,
+      "sha256": "876f2f99237d29100aff3741d3d74c2d9dd670552db97813be0ac04f6860a613",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-fence.glb",
+      "bytes": 722772,
+      "sha256": "22d8ac0a27c00e80787ef5e256c9d5916b825da73186189f1f2a61bbcd272d97",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-flag.glb",
+      "bytes": 630644,
+      "sha256": "61e3eb93ebf12fb3cfa7192a9ad9b45a29b758dc49eef851f488840f6054225e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-light.glb",
+      "bytes": 660188,
+      "sha256": "07c431183dded496cc094d4e7e466243fb5af30a038e68e3caea52049b6bdf84",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-scrap.glb",
+      "bytes": 685892,
+      "sha256": "e10888e6f38d491809dfe16f44a025244f25b93cdac79f573e9d7c850000e0dd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/dress-sign.glb",
+      "bytes": 636056,
+      "sha256": "3f452773c1d39c6aaa873b3989521ba31645b5d86904bf535c94f5e02f008ec5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/enm-bombardier.glb",
+      "bytes": 7483508,
+      "sha256": "0d5978c44b58a2e6340083a8e7c4c6fb67f90dad146184555bf4f5c34a1ef131",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/enm-phantom.glb",
+      "bytes": 5463160,
+      "sha256": "9b9838722d1e99df0fb6c933b9adc32cd7cb55f45302d69dbc56b504742486f1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/enm-ravager.glb",
+      "bytes": 8597080,
+      "sha256": "b2f33a320af495d11be275e4f21f7ed7fcfdbe1a7d860aea70f854b4490ecb93",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/enm-reaper.glb",
+      "bytes": 5378656,
+      "sha256": "2f7ec34433d5fca41b08cc2006fb40de098f14d40d991b647d92106741379554",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/enm-spitter.glb",
+      "bytes": 8818904,
+      "sha256": "c75e1d6431605baae122335fb2e3bb49a3341a1e12442f0baa1fd3d16ccb3a19",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-arch.glb",
+      "bytes": 908820,
+      "sha256": "563d66df0f3828c318e924564282f29e0cb4f1a23e14c40ce69dbbd7e47afe08",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-cliff.glb",
+      "bytes": 903344,
+      "sha256": "cc521b8e4a2ad601f074f86dece3ef51e70a86b05964e25d84bdaece70730267",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-crater.glb",
+      "bytes": 908184,
+      "sha256": "378ec40c45ef232bc06e847e8f38ea26ddc1e4305c2c589505bf78953ba60eaa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-dune.glb",
+      "bytes": 901228,
+      "sha256": "c5db299da8bc9450c19f7206c03251198952957c7b2f5cd4263f77b1d03964f5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-ground.glb",
+      "bytes": 901236,
+      "sha256": "b0cb60c7c04b187528d7bebc779cfc99c58f4c02b86d9ccfd3e90358e95e93a6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-plateau.glb",
+      "bytes": 905652,
+      "sha256": "689c9bcffccdf017df07da3cfc98038edc24826a1ea520dd126306415d401776",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-ridge.glb",
+      "bytes": 905264,
+      "sha256": "8cc2ebd2fde861477e9e69561ba045e8237bf692c4f8709a9f6f1a61f6161782",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-slope.glb",
+      "bytes": 901232,
+      "sha256": "67e3a0096616a9eb2900366d39b49ec60d63b48146f13b173a92a61d12066854",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/env-spire.glb",
+      "bytes": 881084,
+      "sha256": "6e320af58b17e7b0f514c2579750d7793b2f3db86e0e322331504819c87fe522",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/concrete.glb",
+      "bytes": 1476112,
+      "sha256": "48857b7b02ef04af6d90f47e79a5efe8c9dc845dde6e6ac216d0f299fa6171de",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/container.glb",
+      "bytes": 1130860,
+      "sha256": "6ce1b81925bb1cc3ee4c47a035344631ff82aee9d5e5bb20e5e2e1ccad834a74",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/generator.glb",
+      "bytes": 998584,
+      "sha256": "29c03dbc6ae4f30fe3c99702121e2fe2a44100f9a0ce430662ffc0ca2df7f952",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/large.glb",
+      "bytes": 8556756,
+      "sha256": "96a0a6f22fc3b450d1131924d7e25486f530ebb599386f7dcf0e3586ccae6c9d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/machinery.glb",
+      "bytes": 919160,
+      "sha256": "a652d5da0d1ad1309f56d9d22377b93e8afed06af180db2dcce788d646f27806",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/metal.glb",
+      "bytes": 899452,
+      "sha256": "cd7bd8a1ccfb1c448c0b3cd21fba180e88a0b14cedfe2afea5884cae2cd25549",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/pipe-section.glb",
+      "bytes": 920636,
+      "sha256": "c1f5dab041b0dc95990c1889537187a01971ca4311750915f549b9294a4a5aee",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/pipes.glb",
+      "bytes": 1372608,
+      "sha256": "6b366f3f52a7f27195b6d580f3194e590a9abe0399275e366a03cc45a23aab9c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/rock.glb",
+      "bytes": 1036112,
+      "sha256": "826f5a938b40813ae2f5c031c6131522c66a0118250bcbee5fbfb92ed48a1df7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/sandbag.glb",
+      "bytes": 1735492,
+      "sha256": "211d3747049ba42f47aafacff0c82b90bb0f333fcf1e0bd70155f4fff6bdff73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/small.glb",
+      "bytes": 926492,
+      "sha256": "ea585b34f3bbf95b59b357f51b942f81916013c0c6e6452e957d394500be68a8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/fractures/tank.glb",
+      "bytes": 845308,
+      "sha256": "c6885c1ba237a8b5c6ada62e18204eb6602e3a15fdfeb275568ffd8327e4bf4c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/large-reinforced-crate.glb",
+      "bytes": 8306124,
+      "sha256": "28622d00909dcf60d299a1dcd27cfc204516bc1b63ba8310fe3ff8a5cffb3347",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-corner-damaged.glb",
+      "bytes": 664004,
+      "sha256": "b5313398569b1401bcce7ede7007daf46bbb9defa66c070405b26387ac840b3f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-corner-destroyed.glb",
+      "bytes": 743524,
+      "sha256": "fc18f29883c6dc20e3430123a338de148bee528067d81118dd73fa8c3f21118b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-corner-heavy.glb",
+      "bytes": 664932,
+      "sha256": "fb780648073c0bd854c0b50375dc458a7b5378c3d8e9cd8f3f2c52d0a0d8d693",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-corner.glb",
+      "bytes": 638852,
+      "sha256": "60545017eacf8b74673de7d5b8d40d92aa6cb8905acdbc069996d275bf843ff0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-door-damaged.glb",
+      "bytes": 649624,
+      "sha256": "033b9718a025038ab708a049ae821850ed73831e095253d8c335bb01f931b946",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-door-destroyed.glb",
+      "bytes": 743924,
+      "sha256": "3cb53a97728455f6c69fcedc871cb39db530e60004a9447cb8d761b65fc8f4a4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-door-heavy.glb",
+      "bytes": 664784,
+      "sha256": "98a6c0ea6bae7358d951e1082712fd41bbed73490677769b5b8773ff8976e558",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-door.glb",
+      "bytes": 638732,
+      "sha256": "08542bc53596818b47bc584bade49f08353235005700591848f49df5ba4021fb",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-roof-damaged.glb",
+      "bytes": 670332,
+      "sha256": "f7c3f8a1204f2c77334c713ba03e5be3f1996660426228b4a65f90419773cd18",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-roof-destroyed.glb",
+      "bytes": 742104,
+      "sha256": "91e86bcdaedeaf5402674731c6e53d08b8f5646f02ef72e160535a9216ff87c8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-roof-heavy.glb",
+      "bytes": 682304,
+      "sha256": "d4757cce33daa61676cd5de6ca975042f310c3de141126b7041c1e6b5eb5c25b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-roof.glb",
+      "bytes": 663672,
+      "sha256": "0d635ad9837dc6ef4e32a513733456e29f5a2aa3b9b7adfb4097fcbcf6c418df",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-stairs-damaged.glb",
+      "bytes": 684864,
+      "sha256": "21e271340c4c7eb3d1182b81dd449a988d6d5d38c35483df153ee255fa6be287",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-stairs-destroyed.glb",
+      "bytes": 742088,
+      "sha256": "61420726acf4f964fc6967a91dfcdf97163c784b68064298543d0579917ed718",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-stairs-heavy.glb",
+      "bytes": 692248,
+      "sha256": "83e5d84776bf0ecd822cff57f7ecce9b21c5defa77999c7cb7df9a1fbcb8b3fa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-stairs.glb",
+      "bytes": 675088,
+      "sha256": "d6c0ef250720f8cf00ae5971dc79958ba1ed2912a085dd3942e2293eca83a0af",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-wall-damaged.glb",
+      "bytes": 649708,
+      "sha256": "25c15ef00f766ba942a2153daf89b19f6090e60d6056aac9edd7165b7af1d8f5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-wall-destroyed.glb",
+      "bytes": 742124,
+      "sha256": "912e78c07af3aecb674be11d49b581685cec6dad668b4f9b61317507f5e60974",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-wall-heavy.glb",
+      "bytes": 664480,
+      "sha256": "943a8ff6a67d87444d097a5e99f7ebd8fd378ff77df068afbef49895f2789ea3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/mod-wall.glb",
+      "bytes": 638668,
+      "sha256": "2229915d02558552a8a0672049839b4c10175d6fa7a36c0f4cb7dc53d45b0704",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-barrel-damaged.glb",
+      "bytes": 919724,
+      "sha256": "56c4e67d4956c01ee17ca1d2f064e63d807c307423e725f6ee187859dfbed00a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-barrel-destroyed.glb",
+      "bytes": 746940,
+      "sha256": "1dffec237251b37eec55ec812e36a2bae710b98d98a564c4d90587554ac3e739",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-barrel-heavy.glb",
+      "bytes": 834588,
+      "sha256": "c283bfe33fe1d558a57076d3f2d3d8f037dc7d294848457590230e596055751a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-barrel.glb",
+      "bytes": 897960,
+      "sha256": "8800ce4a582c871efe6c34303fe79053d1413a400b277c0455b16e19f1fd7dc2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-concrete-damaged.glb",
+      "bytes": 1448276,
+      "sha256": "864ad3c2ed15d17423cee59510d4daf6754e5b7a4155a3b01e91ee07812b3a97",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-concrete-debris.glb",
+      "bytes": 1474792,
+      "sha256": "2bc8495acc54ba16ef8d5cca45cb3bf7dec87d2dc774a9d9e6165e5161855dab",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-concrete-destroyed.glb",
+      "bytes": 743556,
+      "sha256": "65fe2ad20acb768784e9c2f75e13ded7377ea02849c09ec9b299c95ab396e9b6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-concrete-heavy.glb",
+      "bytes": 1447328,
+      "sha256": "a14bba1f38d183eb945a5bbd5942a3c343df962519ddfa78cfe9aa46dfc92903",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-concrete.glb",
+      "bytes": 1445096,
+      "sha256": "e589757cf5cf0a9cef65baf13d33a3893de1017e16f1978117d9869e606b155b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-container-damaged.glb",
+      "bytes": 990112,
+      "sha256": "6a6c1d5b0e46414d834700c1fe048253e1b4951e69982231ab2d7a49b1026b9b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-container-destroyed.glb",
+      "bytes": 742056,
+      "sha256": "606d0798b8594e50427d5194f00ac8a1d7a52e4e3a0c1412303b8ba63732fbc6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-container-heavy.glb",
+      "bytes": 908272,
+      "sha256": "3f77c46c3ba68c4421e400f3f0891767be2223e0fd23481ec8edd22a40015b46",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-container.glb",
+      "bytes": 1072780,
+      "sha256": "f22addfe7cb5d8c357754230b102f40ea6c06cd69e4774ade410b2f17ae53343",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-generator-damaged.glb",
+      "bytes": 915640,
+      "sha256": "2d6bc442e936625570bb492a9145ae4962d55195cdbe2042cf903650c48bd94b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-generator-destroyed.glb",
+      "bytes": 742084,
+      "sha256": "67c7a01986c91dfb0a57532a6c7a7c7b51f894b28306812a7cf870e883249db1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-generator-heavy.glb",
+      "bytes": 865288,
+      "sha256": "89cb12ddb72617eb75f345a2cd2706846db3ac8be89122c8ae354b008f6c8ad6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-generator.glb",
+      "bytes": 909704,
+      "sha256": "2cb4766792023684fd95b1cafb5848512a1547cd484b1fabb5c05f5d12fb12ab",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-large-damaged.glb",
+      "bytes": 8483736,
+      "sha256": "d131d2e2f84931a09a7e46b259e7e15b56839bb8a0cbd24878175a1f97d407ce",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-large-destroyed.glb",
+      "bytes": 742112,
+      "sha256": "1cf373a31333b0cb4661da507d711c3c17bdd3d7275cfee51aa1e017a69cd687",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-large-heavy.glb",
+      "bytes": 8167332,
+      "sha256": "2aea7325d123a0209e107856e0a51988af274d4b28ed9a8ce2f4e2f576106734",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-large.glb",
+      "bytes": 8306124,
+      "sha256": "28622d00909dcf60d299a1dcd27cfc204516bc1b63ba8310fe3ff8a5cffb3347",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-machinery-damaged.glb",
+      "bytes": 844712,
+      "sha256": "f40cf1673eda1f7d58eccd3b808d98b07a40ab99efc6545cd90ce08f883a2727",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-machinery-destroyed.glb",
+      "bytes": 742088,
+      "sha256": "29ae6444ca34f9a9f373fc7a8d1b018c4a88fb6db204942875a1c39bf65448de",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-machinery-heavy.glb",
+      "bytes": 802164,
+      "sha256": "8e14df38dadb3240d76fc032af271be6deae49a4e706e2133722d60e961009e1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-machinery.glb",
+      "bytes": 789176,
+      "sha256": "9864122eb98c085ad87eca4b4debf22b74b33a709e9b3cd4fbb69b9bd36b41aa",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-metal-damaged.glb",
+      "bytes": 834608,
+      "sha256": "459b2cc8c85574f35dfaf4c987f2f946ad714da078e1d1065f1df3030d2c5bd9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-metal-destroyed.glb",
+      "bytes": 743084,
+      "sha256": "f6c33678c9a5f58ead23adeaa06291c991b6932076cb15c81510a03922caa4b3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-metal-heavy.glb",
+      "bytes": 790696,
+      "sha256": "0e1bd4eb03f49222dd97aa1fbce37e91338217a6c9c80f9e43be1962bea96777",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-metal.glb",
+      "bytes": 787872,
+      "sha256": "8ed79c134c0f7173fd04ec489b6509566592ab59c0276b4edf0738ba716d9d1f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipe-section-damaged.glb",
+      "bytes": 850480,
+      "sha256": "aabdc0cb2c07fc7dbef6b2c69c0c23614e23dd601bd9d8a1dd8b78afd8f38184",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipe-section-destroyed.glb",
+      "bytes": 742116,
+      "sha256": "0170664e5a19b586e36f71db90087bfd5766d19d0a0edd5d2e8f3e7c978f3e15",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipe-section-heavy.glb",
+      "bytes": 781512,
+      "sha256": "aa8fabedab47eca6e6f114ac8a8e75f7eafcb1df6950ab23e5da033ad2f3924f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipe-section.glb",
+      "bytes": 822092,
+      "sha256": "3ef5c60632de84f486be8e868933320b5ccaa0a7b353845c06839ec6dffa7dbe",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipes-damaged.glb",
+      "bytes": 1156240,
+      "sha256": "b07d09d84a43e17febd603ca5141ef572363d637023d1e6af0bf621813e87a37",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipes-destroyed.glb",
+      "bytes": 742088,
+      "sha256": "e253086958c5c76d471c90546b18f36f9224e595f500bafd32aa9fae5cf694db",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipes-heavy.glb",
+      "bytes": 1007788,
+      "sha256": "2b662e887e9f7e477c8e59469d1e506598254cb91874360b57198ba613b1e5dd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-pipes.glb",
+      "bytes": 1110488,
+      "sha256": "06faecc203d723352dc817fa864e1acc426c24f090522c2f7cdc2ab70c31436e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-rock-damaged.glb",
+      "bytes": 1638924,
+      "sha256": "db726946678b87f909f97ce4a887af23dd1691835ce4d16832bcaa0a2cb61c73",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-rock-destroyed.glb",
+      "bytes": 742096,
+      "sha256": "34bdb158004c102a71620e20d9a81be34e352794e3f6f0c2f6ccc3716db50f4c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-rock-heavy.glb",
+      "bytes": 1611224,
+      "sha256": "913e5741989c2119363234baec813affb590a74efb9cb14a322f43af68e8a916",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-rock.glb",
+      "bytes": 1005988,
+      "sha256": "c3d440e0408eb542f1683082955c1a86404bcf326902bfad22cce5f0a86c441d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-sandbag-damaged.glb",
+      "bytes": 1648200,
+      "sha256": "6da5924b6eaee9a061730316c401f9ba74140e6ba744f3d85b570a43c01380b3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-sandbag-destroyed.glb",
+      "bytes": 743524,
+      "sha256": "70b0b502aad197d7493e88291022044e3bd99db874301e96d43953f0c464e49a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-sandbag-heavy.glb",
+      "bytes": 1598288,
+      "sha256": "50ac2dbea611764aa8a096fdb4afcee12d86adc356bd4c2aa5d9d872651571d4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-sandbag.glb",
+      "bytes": 1642568,
+      "sha256": "8ba41b7dc9f37469779ea86b3fac9dd183ed7a3956907199c955f8186191e0be",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-small-damaged.glb",
+      "bytes": 826196,
+      "sha256": "2f31dc087b18fbe0578ffdf8a26ad787f991e7c2dcfcbac20dc81b2f40f05a24",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-small-destroyed.glb",
+      "bytes": 746344,
+      "sha256": "08318d645ded7d638f85be574215260039f220d459d9fd3626442bb5f91dce65",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-small-heavy.glb",
+      "bytes": 803368,
+      "sha256": "b8514749c04cfb622b8b0d067e182a4864051b8898af4e11f5a7a16ee87ae6fd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-small.glb",
+      "bytes": 850268,
+      "sha256": "9ea94c836e9abccdbde9c4268622a9fc069a49e916e3ac438e9f6288ec3083da",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-tank-damaged.glb",
+      "bytes": 816032,
+      "sha256": "093dea94e2fd314d08abfd02630413d7f1045c087c776ae8caf292be24d2b150",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-tank-destroyed.glb",
+      "bytes": 742068,
+      "sha256": "f1c6a877c68e57b0f04de7360ecc8f60ad68f049bc0dbe39ec3445f2a3d159cb",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-tank-heavy.glb",
+      "bytes": 769808,
+      "sha256": "854196ad1fabbaff3330a45b45c21c280d56d72abd2f171860dba3cf3676af9e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-tank.glb",
+      "bytes": 807860,
+      "sha256": "0cbbd80d1eb7dc1af1604786eb0d49a9a28b261eb03dff2f5b383b8aab09a3b6",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-watchtower-damaged.glb",
+      "bytes": 866556,
+      "sha256": "93d7bee46cb5086accfa17ed3f2e76077ef078fb554b18a0382a4c1cc36b7778",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-watchtower-destroyed.glb",
+      "bytes": 742028,
+      "sha256": "138ebb4b366b26a5862f80e8e54a958b0f78a9250671065eceded215d6f08f4f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-watchtower-heavy.glb",
+      "bytes": 799740,
+      "sha256": "55ec48779e1ffb177e268c86d08dc095c50207353133da27c62974ce17c28699",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/obs-watchtower.glb",
+      "bytes": 896644,
+      "sha256": "ad49b88d7246060f3d1dd98ddb7f9d783876c68296653d98646e54ea961f4fe8",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/pickup-ammo.glb",
+      "bytes": 639540,
+      "sha256": "b69d9528904911fd73eed5decb2e3b9c3fd53734a89c59ec09c95d48a80a8627",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/pickup-armor.glb",
+      "bytes": 638528,
+      "sha256": "890191a22cd86d2250d703c6705d4d46b7e203db4394878fa55663d41650c2f9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/pickup-grenade.glb",
+      "bytes": 641724,
+      "sha256": "357709131e293f178774ac0a1a4f3327dba970a9e11897c7c814dd068371a213",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/pickup-health.glb",
+      "bytes": 641160,
+      "sha256": "e91a12bb7fd843f55ece59b24a21a45bec733db86298ba77f3fce255ddae1ec5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-bench.glb",
+      "bytes": 659756,
+      "sha256": "aa276fb629403fdce1793c6d672b71247c960606c02a96ce3be75d62ec2cf038",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-gen.glb",
+      "bytes": 674336,
+      "sha256": "41a3a7e3d2c3b6531221c55dc53fa266f886be5712615619312c333f6d47bca1",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-locker.glb",
+      "bytes": 674796,
+      "sha256": "dd57db2404b62a29b8b337dcd7064a99cb6b78e08adc8e53abd32ade5446dc51",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-oxygen.glb",
+      "bytes": 682240,
+      "sha256": "2fdfd1cf3431331b895e49ff8f77981a6472baf655daf8e715af83db25006518",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-pallet.glb",
+      "bytes": 648248,
+      "sha256": "baf0bda84f1889e58b5349480c52e865de1062cfc10ceaf7cf737c22ad2b4140",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-power.glb",
+      "bytes": 674760,
+      "sha256": "37b7441966a2c5eb1ed9469cc44d627fec43546b93e2e9672a2d6cc6eee5f8e5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-spool.glb",
+      "bytes": 834888,
+      "sha256": "a075b243e4ce3fc809da670dbb45f651317387147092d75c7e725f2c02d1f962",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-storage.glb",
+      "bytes": 657728,
+      "sha256": "26b1845f76afc1902ca10e9808562c37aa43a3ba45960c94051d756b778a733c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-terminal.glb",
+      "bytes": 641792,
+      "sha256": "9463571dec6977c8fbb1d8f0853a1bd591def445f1926249bbbad6ec4d91d32e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-tools.glb",
+      "bytes": 658556,
+      "sha256": "1f29796781ed718a056d64533af34360898f92c1fc41d28b6c14b08217f8cb8c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/prop-vent.glb",
+      "bytes": 659692,
+      "sha256": "458cc94983095b443d7a5cf5977fbc76b06f9b7c07c2e87cb48eeceea62407a3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/terrain/basalt-0.glb",
+      "bytes": 6312,
+      "sha256": "d2da5c6cd8b98bc85e5d377dc392ef57c09f5dda61869b46cb68c2f3750a5df4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/terrain/basalt-1.glb",
+      "bytes": 6876,
+      "sha256": "f5fb21057eb9253a7edca682d26b0ad9391aa79b14232698f7fe374dbc2050d2",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/terrain/basalt-2.glb",
+      "bytes": 7436,
+      "sha256": "43cd56606e93bbaf91070600963b5112d8c860f261775e84ef4101ef6e3d550b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/terrain/basalt-3.glb",
+      "bytes": 6316,
+      "sha256": "cddc6eff10c88e25c1dedff08517f80ca4c672e45eb60b4bb84121bcec247722",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/terrain/basalt-4.glb",
+      "bytes": 6876,
+      "sha256": "6b842b638a7c96bc0f68a76a9c49e59090f6e7d7dd5b0016f1d23b941d130e60",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/thr-mex1.glb",
+      "bytes": 665016,
+      "sha256": "359fde6e03108088dfd8be1d223593cceb55b9e5667d37fdfe7a8a2e2f81d03e",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-antenna.glb",
+      "bytes": 647896,
+      "sha256": "68f1c191cd15f30cdefbd0769fed9481d41a07b753e2e15fe66565748e7297ca",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-drill.glb",
+      "bytes": 675760,
+      "sha256": "fa96f8345d88626c60468ede4fad9d5909dda48fd67b03f88db8ad9f25b5e5e4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-milrover.glb",
+      "bytes": 691992,
+      "sha256": "6bd56f4b75f5ee0dfae01becda4ba4391602ff08297455975694f1b680759944",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-pod.glb",
+      "bytes": 653984,
+      "sha256": "154fb2f192c5a0a3c962a6b09fbc49e96fcaaf1456e479c4ad828581640b5b5c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-rover-parts.glb",
+      "bytes": 648640,
+      "sha256": "3266d127d3e4ff334c4b239a724ad47f2a25483fd07a5209381b5950abd99b95",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-rover.glb",
+      "bytes": 683772,
+      "sha256": "05efd74af97ee3533a53982ec28f36ff70bfee5c323a7b8412544178b7369ff7",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-trailer.glb",
+      "bytes": 657664,
+      "sha256": "38e72619ab8c51f533e0507ccafa57bd4d4899edbe56b21de9e71bff01013f9b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/veh-truck.glb",
+      "bytes": 733048,
+      "sha256": "c20d8705d751a48c7f42c8c8ad66958cc38bdd13389952700b48a5766950de07",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-ar01.glb",
+      "bytes": 771652,
+      "sha256": "ce8eacff4fef6729fce0d6835152b49e09ebb89ec9765cdcb50055e8b6d7649f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-brk12.glb",
+      "bytes": 754896,
+      "sha256": "19db98274bf632b8dd02a91e6d51067002cb5703f0c7f44a0385c97ce92315d5",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-gl6.glb",
+      "bytes": 736624,
+      "sha256": "c8a93cda18b04f389045afaccefa38fb545e878c85881afa71bc30fb7497820a",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-hx40.glb",
+      "bytes": 759540,
+      "sha256": "efe0217d89ac88739d6a8f578bcf62544bc43c2b4dd68fb707d982c305d247a4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-omega6.glb",
+      "bytes": 759576,
+      "sha256": "f37ac91b8aaf714c91cea1ec41939d6e6dc65144f26aff923473aae044d7cdd0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-px9.glb",
+      "bytes": 737252,
+      "sha256": "146b53534f59c3f303ba175bee26bfb94d16923b1e7492bb13c742b59d00ee26",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-sp18.glb",
+      "bytes": 711408,
+      "sha256": "3a038bfab1e8375686abb98effa3c362ae97e937d44afc3ded152c5788df655f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/models/wpn-vpr7.glb",
+      "bytes": 771004,
+      "sha256": "ab1d8b40f7a743d1c941a262347508d6f806ad5f4eb553abd234619db7936bcf",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/main-menu-cinematic.jpg",
+      "bytes": 368345,
+      "sha256": "67436e134242e40d23ac32664c4fa1d3080a4cb0ffeb01a3360094ef52bfc001",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/main-menu-cinematic.webp",
+      "bytes": 287730,
+      "sha256": "b1bb9f23aa2d0046b5d204ffc6cd62580df9300f1f617fe30afe4046bdef546c",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/main-menu-mars.jpg",
+      "bytes": 456540,
+      "sha256": "4946995bf82d981ea0e9cdf989037cee7ddca35bf997a9bc29177fb4fa203668",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/ammo-scavenger.jpg",
+      "bytes": 224590,
+      "sha256": "1a4758fa9c42ebfc0bc94f86840c0ef1b211ae73c94cc43ae93ebb6876613a0f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/ballistics.jpg",
+      "bytes": 200446,
+      "sha256": "c22170eb9c04e5fe38bb62386080512a124d552efab3ce39ab1ce4f679c48b31",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/blast-chamber.jpg",
+      "bytes": 205617,
+      "sha256": "52320900683218600b0bcc01fd3867691e7351581be29e49577406683f0ebbac",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/cycling-system.jpg",
+      "bytes": 193979,
+      "sha256": "53924a7378164d541029b7b3bbf6cdd0d8375e3387b3bfd36534a5237f8369f9",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/energy-efficiency.jpg",
+      "bytes": 186336,
+      "sha256": "401852123025ff061a5bfb4730db7fce1264046be41e74474fdc1f5c0ddb05a0",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/extended-dodge.jpg",
+      "bytes": 159888,
+      "sha256": "4da5a07beccae5e7eb27c3c3302cd537ce9f9f8fec7f5e18f6ed69eb1e33f6de",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/feed-system.jpg",
+      "bytes": 175823,
+      "sha256": "b375c68409cea8b70031306307ac0355c7dd82efeda14ebc1f6746e851113fc4",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/field-cycling.jpg",
+      "bytes": 179332,
+      "sha256": "52a16ac0d399561ce779435b0374d0d0f28c1e135198cfe18cba27b19a19801b",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/field-damage.jpg",
+      "bytes": 180517,
+      "sha256": "fe430717d45836d524201ec8d1a45e0aa62347fd518df057a25b57abfdaa3740",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/field-mobility.jpg",
+      "bytes": 180414,
+      "sha256": "cc987bdecdd26a8ab59c431ada2e5c919a3f85220c8ec702ad32f28ec7c293dc",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/jet-assembly.jpg",
+      "bytes": 164631,
+      "sha256": "eebf02a8afb8e9878413ded6d592ed9634313cf96d4f8493e736e026f9e5f14f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/kinetic-impact.jpg",
+      "bytes": 218211,
+      "sha256": "3e7b3b509a2d844183ec43d2cb01dc47c38569e22403f27dad4d51a48dca4581",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/neural-link.jpg",
+      "bytes": 176151,
+      "sha256": "df21b5a66da6f0210d4b9d1dc4f83301bc42c4a897ea4da0a06e8906778f6133",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/ordnance.jpg",
+      "bytes": 186455,
+      "sha256": "36cb2c645a3d057a5ba2b4eb473d9324ccd13aeb957718b1d71c824160cc1a7d",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/penetration.jpg",
+      "bytes": 192623,
+      "sha256": "f89246423556e733c4c52206fe81cde62ef362baba25d345b08dee1fafa8aea3",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/reload-actuator.jpg",
+      "bytes": 184237,
+      "sha256": "fe1d6676a96f69daecb65b7b065f226243f096b64acd9edbe6c235f4aad990dd",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/servo-array.jpg",
+      "bytes": 160746,
+      "sha256": "1033c773722f304a945c4a8b7bd57cc96ec38ef5905036c677abb1c54699bb09",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/shield-plating.jpg",
+      "bytes": 197890,
+      "sha256": "1742f327a7c8ecc28317ae461a2d543f059fd70af23e9c1745a4470f399e1d93",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/trauma-system.jpg",
+      "bytes": 198196,
+      "sha256": "a4c7a05cb867edd536a92a28b89a993ab4d927e2df177190bd2e4f15e7e2696f",
+      "publication": "withheld; rights not established"
+    },
+    {
+      "path": "public/assets/ui/upgrades/volatile-core.jpg",
+      "bytes": 197245,
+      "sha256": "84745b032182c3281f69d13959fdd5fdd47902f87c069744f54166b1e56549ab",
+      "publication": "withheld; rights not established"
+    }
+  ]
+}

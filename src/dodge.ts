@@ -1,0 +1,13 @@
+export const dodgeBalance={capacity:100,cost:100,distance:6,speed:24,damage:35,windup:.08,recovery:.14,energyPerMeter:2.6,sprintPerSecond:16,sprintRestart:18};
+export class EnergyDodge{
+ sprintLocked=false;sprinting=false;energy=100;phase:'idle'|'windup'|'active'|'recovery'='idle';private remaining=0;private duration=0;direction={x:0,z:1};readonly hit=new Set<unknown>();
+ get active(){return this.phase==='active';}get busy(){return this.phase==='active'||this.phase==='windup';}
+ reset(){this.sprintLocked=false;this.sprinting=false;this.energy=100;this.phase='idle';this.remaining=0;this.hit.clear();}
+ request(x:number,z:number,distance=6,cost=100){cost=Math.max(55,Math.min(100,cost));if(this.phase!=='idle'||this.energy+1e-6<cost)return false;const length=Math.hypot(x,z);if(length<.001)return false;this.direction={x:x/length,z:z/length};this.energy-=cost;this.duration=Math.max(1,Math.min(10,distance))/dodgeBalance.speed;this.phase='windup';this.remaining=dodgeBalance.windup;this.hit.clear();return true;}
+ step(dt:number){let distance=0,started=false,finished=false,remaining=Math.min(.1,Math.max(0,dt));for(let i=0;i<4&&remaining>0&&this.phase!=='idle';i++){const h=Math.min(remaining,this.remaining);remaining-=h;this.remaining-=h;if(this.phase==='active')distance+=h*dodgeBalance.speed;if(this.remaining<=1e-8){if(this.phase==='windup'){this.phase='active';this.remaining=this.duration;started=true;}else if(this.busy){this.phase='recovery';this.remaining=dodgeBalance.recovery;finished=true;}else{this.phase='idle';this.remaining=0;}}}return {distance,started,finished};}
+ stop(){if(this.busy){this.phase='recovery';this.remaining=dodgeBalance.recovery;}}
+ canSprint(){return this.phase==='idle'&&!this.sprintLocked&&this.energy>0;}
+ movement(dt:number,distance:number,intendedSpeed:number,wantsSprint:boolean,valid:boolean){this.sprinting=false;if(dt<=0||this.phase!=='idle'||!valid||distance<.001)return;const moved=Math.min(distance,Math.max(0,intendedSpeed)*dt);if(wantsSprint&&this.canSprint()){this.sprinting=moved>.001;this.energy=Math.max(0,this.energy-dodgeBalance.sprintPerSecond*dt*Math.min(1,moved/Math.max(.001,intendedSpeed*dt)));if(this.energy<=.001){this.energy=0;this.sprintLocked=true;}}else{this.charge(moved,true);if(this.energy>=dodgeBalance.sprintRestart)this.sprintLocked=false;}}
+ charge(distance:number,validMovement:boolean){if(this.phase!=='idle'||!validMovement)return;this.energy=Math.min(100,this.energy+Math.max(0,distance)*dodgeBalance.energyPerMeter);}
+}
+export function segmentDistance(x:number,z:number,ax:number,az:number,bx:number,bz:number){const dx=bx-ax,dz=bz-az,t=Math.max(0,Math.min(1,((x-ax)*dx+(z-az)*dz)/Math.max(.000001,dx*dx+dz*dz)));return Math.hypot(x-ax-dx*t,z-az-dz*t);}
