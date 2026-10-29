@@ -1,5 +1,5 @@
 import {frameProfile} from './frameProfile.ts';
-import {blocksCharacters,type CollisionCategory} from './collisionPolicy.ts';
+import {blocksCharacters,supportsCharacters,type CollisionCategory} from './collisionPolicy.ts';
 import {terrainHeight,terrainTraversable} from './terrainHeight.ts';
 export const WORLD_LIMIT=94.5;
 export type Position={x:number;y:number;z:number};
@@ -17,15 +17,15 @@ export function resolvePenetration(p:Position,covers:Solid[],radius:number,dt:nu
 }
 const overlaps=solidOverlap;
 export function surfaceHeight(p:Position,c:Solid){if(!c.supportOnly)return c.h;const r=Math.max(Math.abs(p.x-c.x)/(c.w*.5),Math.abs(p.z-c.z)/(c.d*.5));return (c.base??0)+(c.h-(c.base??0))*Math.max(0,1-r*r);}
-export function support(p:Position,covers:Solid[],radius=.5){let h=terrainHeight(p.x,p.z);for(const c of covers)if(c.hp>0&&blocksCharacters(c)&&overlaps(p,c,radius)&&(c.supportOnly||c.h<=p.y+.015))h=Math.max(h,surfaceHeight(p,c));return h;}
+export function support(p:Position,covers:Solid[],radius=.5){let h=terrainHeight(p.x,p.z);for(const c of covers)if(c.hp>0&&supportsCharacters(c)&&overlaps(p,c,radius)&&(c.supportOnly||c.h<=p.y+.015))h=Math.max(h,surfaceHeight(p,c));return h;}
 export class Body {
  diagnostics={supportLost:0,invalidGround:0,penetrations:0};private lastSupport?:Solid;vy=0;grounded=true;coyote=.1;buffer=0;
  requestJump(){this.buffer=.14;}
  reset(){this.lastSupport=undefined;this.vy=0;this.grounded=true;this.coyote=.1;this.buffer=0;}
  step(p:Position,dx:number,dz:number,dt:number,covers:Solid[],radius=.55,impulse=9,phase=false){return frameProfile.measure('characterCollision',()=>this.advance(p,dx,dz,dt,covers,radius,impulse,phase));}
  private advance(p:Position,dx:number,dz:number,dt:number,covers:Solid[],radius=.55,impulse=9,phase=false){
- if(this.lastSupport&&(this.lastSupport.hp<=0||!blocksCharacters(this.lastSupport))){this.diagnostics.supportLost++;this.grounded=false;this.coyote=0;this.lastSupport=undefined;}
- covers=covers.filter(c=>Math.abs(c.x-p.x)<c.w/2+Math.abs(dx)+radius+1&&Math.abs(c.z-p.z)<c.d/2+Math.abs(dz)+radius+1&&c.hp>0&&blocksCharacters(c));
+ if(this.lastSupport&&(this.lastSupport.hp<=0||!supportsCharacters(this.lastSupport))){this.diagnostics.supportLost++;this.grounded=false;this.coyote=0;this.lastSupport=undefined;}
+ covers=covers.filter(c=>Math.abs(c.x-p.x)<c.w/2+Math.abs(dx)+radius+1&&Math.abs(c.z-p.z)<c.d/2+Math.abs(dz)+radius+1&&c.hp>0&&supportsCharacters(c));
  if(!phase&&resolvePenetration(p,covers,radius,Math.min(dt,.05)))this.diagnostics.penetrations++;
  const count=Math.max(1,Math.max(Math.ceil(dt/.008),Math.ceil(Math.hypot(dx,dz)/.12)));const h=dt/count;
  for(let i=0;i<count;i++){
@@ -46,7 +46,7 @@ export class Body {
  if(this.vy<=0)for(const c of covers){const top=surfaceHeight(p,c);if(c.hp>0&&overlaps(p,c,radius*.85)&&old>=top-.015&&next<=top)landing=Math.max(landing,top);}
  if(this.vy<=0&&next<=landing){p.y=landing;this.vy=0;this.grounded=true;this.coyote=.1;}else {p.y=this.vy===0?Math.min(p.y,next):next;this.grounded=false;}
  }
- this.lastSupport=this.grounded?covers.find(c=>c.hp>0&&blocksCharacters(c)&&Math.abs(surfaceHeight(p,c)-p.y)<.025&&overlaps(p,c,radius*.85)):undefined;
+ this.lastSupport=this.grounded?covers.find(c=>c.hp>0&&supportsCharacters(c)&&Math.abs(surfaceHeight(p,c)-p.y)<.025&&overlaps(p,c,radius*.85)):undefined;
  }
 }
 /** Choose an actual edge takeoff and inset landing point on a reachable top. */

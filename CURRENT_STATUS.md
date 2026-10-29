@@ -1,0 +1,8 @@
+# Current completion pass — 2026-10-29
+
+- Cleanup: 3,642,254,024 bytes moved out of the active project into the sibling MARS_RECOVERY_2026-10-29 folder. Approved assets, source and 205 Blender originals preserved. The complete pre-pass ZIP remains in that recovery folder.
+- Verified fixes: walkable corpse support; actual bullets accumulate corpse damage; fifth standard hit fragments a corpse; explosions fragment immediately; small rubble retains interactive proxies after draw batching and wakes on impacts/contact; reusable batching slots avoid geometry growth on repeated pushes; visible boss health bars remain on screen.
+- Verification: all 161 unit tests, TypeScript and production build pass. Real-browser checks pass: movement 3/3, animation 12/12, repair gameplay 12/12, physical world 10/10, gameplay overhaul 21/21, suit 20/20, cinematic visual 10/10, boss repair 87/87, boss health framing 3/3, remains interaction 2/2. Evidence is in art/finalization-2026-10-29.
+- Remaining engineering: live performance acceptance remains unresolved. Earlier 30-second Wave 70 developer stress profiling measured 16.6–20.3 FPS; muting audio did not help. A fresh Wave 20 audible profile is underway. Small decorative pieces still use simplified ground motion, rather than full mutual rigid-body collision; do not claim universal debris nonintersection.
+- GitHub: authenticated existing Git credential as garryavetisssian. Private target mars-last-stand does not exist yet; no remote/push performed. Sound approval reaffirmed by owner. Do not invent redistribution rights for other supplied media.
+- Delivery pending: commit/publish reviewed source, updated complete source archive and fresh-extraction verification after remaining fixes.

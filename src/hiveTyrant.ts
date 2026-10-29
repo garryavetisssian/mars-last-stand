@@ -85,8 +85,8 @@ export class HiveTyrants{
    b.bar.classList.toggle('hit',Number(b.root.userData.healthHitUntil??0)>now);if(!active||b.hp<=0||b.phase==='Emerging'){hide(b);continue;}
    const anchor=b.head.getWorldPosition(V());anchor.y+=4.8;
    if(!visible(b.root.position)&&b.glow.value<.2){hide(b);continue;}
-   const screen=anchor.clone().project(camera),upper=(b.nodes.get('body')??b.head).getWorldPosition(V()).add(V(0,7,0)).project(camera);screen.y=Math.max(screen.y,upper.y);if(screen.z< -1||screen.z>1||Math.abs(screen.x)>.96||Math.abs(screen.y)>.9){hide(b);continue;}
-   const x=(screen.x*.5+.5)*width,y=(-screen.y*.5+.5)*height,w=T.MathUtils.clamp(150*30/camera.position.distanceTo(anchor),68,142);
+   const screen=anchor.clone().project(camera),upper=(b.nodes.get('body')??b.head).getWorldPosition(V()).add(V(0,7,0)).project(camera);screen.y=Math.max(screen.y,upper.y);const body=b.root.position.clone().add(V(0,2,0)).project(camera),bodyVisible=body.z>=-1&&body.z<=1&&Math.abs(body.x)<1&&Math.abs(body.y)<1;if(screen.z< -1||screen.z>1||(!bodyVisible&&(Math.abs(screen.x)>.96||Math.abs(screen.y)>.9))){hide(b);continue;}
+   const w=T.MathUtils.clamp(150*30/camera.position.distanceTo(anchor),68,142),x=T.MathUtils.clamp((screen.x*.5+.5)*width,w/2+8,width-w/2-8),y=T.MathUtils.clamp((-screen.y*.5+.5)*height,78,height-140);
    if(placed.some(p=>Math.abs(p.x-x)<(p.w+w)/2+5&&Math.abs(p.y-y)<25)){hide(b);continue;}placed.push({x,y,w});
    const position=x.toFixed(1)+':'+y.toFixed(1);if(b.bar.dataset.anchor!==position){b.bar.dataset.anchor=position;b.bar.style.transform='translate3d('+x.toFixed(1)+'px, '+y.toFixed(1)+'px, 0) translate(-50%, -100%)';}const size=w.toFixed(1)+'px';if(b.bar.style.width!==size)b.bar.style.width=size;if(b.bar.hidden)b.bar.hidden=false;
    const value=Math.round(100*b.hp/b.max);if(b.bar.dataset.health!==String(value)){b.bar.dataset.health=String(value);b.fill.style.width=value+'%';b.bar.setAttribute('aria-valuenow',String(value));}

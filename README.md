@@ -67,6 +67,8 @@ npm run dev
 
 Open the address printed by Vite. `?dev=1` enables the existing development controls in a development server; production builds hide those controls.
 
+**Complete local-project ZIP (2026-10-29):** the owner’s complete-project archive includes the original `public/assets/` tree, GLBs, animations, textures, audio, Blender sources and production tools. No separate asset restoration is needed when using that archive. The following restriction applies to the source-only Git snapshot, not to the complete local archive.
+
 **Required asset restoration:** this source repository deliberately omits the model, image, texture, music and sound binaries pending rights clearance. A clone alone is not the complete visual/audio game. Restore the original `public/assets/` tree from an authorized local backup without changing filenames. See [asset requirements](docs/repository/ASSET_REQUIREMENTS.md). Missing-asset fallback behavior is not a substitute for the approved game.
 
 ```sh

@@ -8,3 +8,6 @@ export type CollisionTarget={category?:CollisionCategory;projectileBlocking?:boo
 export function collisionCategory(c:CollisionTarget):CollisionCategory{if(c.category)return c.category;if(c.assetId==='SMALL-DEBRIS')return 'small-debris';if(c.assetId==='ORGANIC-CORPSE')return 'ordinary-corpse';if(c.assetId==='PHYSICAL-DEBRIS')return 'large-fragment';return 'solid-gameplay';}
 export function blocksProjectiles(c:CollisionTarget){const k=collisionCategory(c);return k!=='small-debris'&&k!=='visual-particle'&&k!=='ordinary-corpse'&&c.projectileBlocking!==false;}
 export function blocksCharacters(c:CollisionTarget){const k=collisionCategory(c);return k!=='small-debris'&&k!=='visual-particle'&&k!=='ordinary-corpse'&&c.characterBlocking!==false;}
+
+/** Walkable corpse ramps support feet without becoming walls or pathfinding obstacles. */
+export function supportsCharacters(c:CollisionTarget&{supportOnly?:boolean}){return blocksCharacters(c)||(collisionCategory(c)==='ordinary-corpse'&&c.supportOnly===true&&c.characterBlocking!==false);}
