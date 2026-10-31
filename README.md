@@ -2,6 +2,8 @@
 
 An elevated 2.5D survival shooter set in a destructible Martian military outpost. Fight escalating alien waves, choose upgrades, manage ammunition and suit energy, and survive the Hive Tyrant and Blackout Protocol.
 
+**Play the public development build:** [MARS: LAST STAND](https://mars-last-stand.vercel.app/) — opens directly in a desktop browser; no repository login required.
+
 **Status:** playable development project. Release readiness remains open, especially sustained performance and asset publication rights. This repository is a source handoff, not a commercially cleared asset distribution.
 
 ## Gameplay
