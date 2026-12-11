@@ -93,8 +93,11 @@ export async function installEnvironment(arena:Arena,renderer:T.WebGLRenderer){
   groups.get('intact')!.visible=true;const visual=installDamageAppearance(c,root,id);environmentAssets.covers++;
   removers.push(()=>{visual.dispose?.();delete c.visual;c.mesh.remove(root);original.forEach(o=>c.mesh.add(o));c.mesh.visible=c.hp>0;for(const m of materials.values())m.dispose();});
  }
- // These are the ten existing cover records after the four perimeter bounds. No new solids.
-
+ // Pre-warm unique GLB downloads concurrently while preserving deterministic cover assembly order.
+ const prefetchIds=new Set<string>(['OBS-CONCRETE-DEBRIS','OBS-ROCK']);
+ for(const c of baseline)if(c.assetId)for(const cell of tiles(c,c.assetId))prefetchIds.add(cell.id);
+ if(baseline.some(c=>c.barrel))prefetchIds.add('OBS-BARREL');
+ await Promise.allSettled([...prefetchIds].map(id=>raw(id)));
  for(const c of baseline.filter(c=>c.assetId)){try{await cover(c,c.assetId!);}catch(error){environmentAssets.errors.push(String(error));}}
  for(const c of baseline.filter(c=>c.barrel)){try{await cover(c,'OBS-BARREL');}catch(error){environmentAssets.errors.push(String(error));}}
  // Replace only existing small, non-solid ground dressing; retain position and dimensions.
